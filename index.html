@@ -69,370 +69,105 @@
       margin-bottom: 12px;
     }
 
-    .tap-emblem {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      cursor: pointer;
-      user-select: none;
-      -webkit-tap-highlight-color: transparent;
-    }
+    .tap-emblem { display: flex; align-items: center; gap: 12px; cursor: pointer; user-select: none; -webkit-tap-highlight-color: transparent; }
 
     .photo-badge {
-      width: 58px;
-      height: 58px;
-      border-radius: 16px;
+      width: 58px; height: 58px; border-radius: 16px;
       border: 1px solid rgba(255, 255, 255, 0.25);
-      background:
-        linear-gradient(180deg, rgba(5, 8, 15, 0.15), rgba(5, 8, 15, 0.72)),
+      background: linear-gradient(180deg, rgba(5, 8, 15, 0.15), rgba(5, 8, 15, 0.72)),
         url("https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=380&q=75") center/cover;
-      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.45);
-      flex-shrink: 0;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.45); flex-shrink: 0;
     }
 
     .week-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      margin-top: 4px;
-      padding: 3px 10px;
-      border-radius: 999px;
-      font-size: 11.5px;
-      font-weight: 800;
-      background: rgba(16, 185, 129, 0.16);
-      color: #6ee7b7;
-      border: 1px solid var(--border-emerald);
+      display: inline-flex; align-items: center; gap: 6px; margin-top: 4px;
+      padding: 3px 10px; border-radius: 999px; font-size: 11.5px; font-weight: 800;
+      background: rgba(16, 185, 129, 0.16); color: #6ee7b7; border: 1px solid var(--border-emerald);
     }
 
-    .card {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      padding: 16px;
-    }
+    .card { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 16px; }
 
     .profile-strip {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
       background: linear-gradient(135deg, rgba(12, 27, 42, 0.95), rgba(16, 25, 43, 0.95));
-      border: 1px solid var(--border-cyan);
-      border-radius: var(--radius-lg);
-      padding: 14px 16px;
+      border: 1px solid var(--border-cyan); border-radius: var(--radius-lg); padding: 14px 16px;
     }
 
-    .discrete-metrics {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-top: 6px;
-      font-size: 12px;
-      color: var(--text-sec);
-    }
-    .discrete-metrics span {
-      padding: 3px 9px;
-      border-radius: 999px;
-      background: rgba(7, 13, 24, 0.78);
-      border: 1px solid var(--border);
-    }
+    .discrete-metrics { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; font-size: 12px; color: var(--text-sec); }
+    .discrete-metrics span { padding: 3px 9px; border-radius: 999px; background: rgba(7, 13, 24, 0.78); border: 1px solid var(--border); }
 
     .badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      padding: 4px 10px;
-      border-radius: 999px;
-      font-size: 11px;
-      font-weight: 800;
-      background: rgba(16, 185, 129, 0.15);
-      color: #6ee7b7;
-      border: 1px solid rgba(16, 185, 129, 0.35);
+      display: inline-flex; align-items: center; gap: 5px; padding: 4px 10px; border-radius: 999px;
+      font-size: 11px; font-weight: 800; background: rgba(16, 185, 129, 0.15); color: #6ee7b7; border: 1px solid rgba(16, 185, 129, 0.35);
     }
     .badge-cyan { background: rgba(56, 189, 248, 0.14); color: #7dd3fc; border-color: rgba(56, 189, 248, 0.35); }
     .badge-amber { background: rgba(245, 158, 11, 0.16); color: #fcd34d; border-color: rgba(245, 158, 11, 0.36); }
     .badge-rose { background: rgba(244, 63, 94, 0.16); color: #fda4af; border-color: rgba(244, 63, 94, 0.36); }
 
     .label {
-      display: block;
-      font-size: 10.5px;
-      font-weight: 800;
-      color: var(--text-sec);
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      margin-bottom: 5px;
+      display: block; font-size: 10.5px; font-weight: 800; color: var(--text-sec);
+      text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 5px;
     }
 
     .input, .select, .textarea {
-      width: 100%;
-      padding: 10px 12px;
-      border-radius: var(--radius-sm);
-      border: 1px solid var(--border);
-      background: var(--bg-input);
-      color: var(--text);
-      font-size: 13.5px;
+      width: 100%; padding: 10px 12px; border-radius: var(--radius-sm);
+      border: 1px solid var(--border); background: var(--bg-input); color: var(--text); font-size: 13.5px;
     }
     .input:focus, .select:focus, .textarea:focus { outline: none; border-color: var(--emerald); }
 
     .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 7px;
-      padding: 10px 14px;
-      border-radius: var(--radius-sm);
-      border: 1px solid var(--border);
-      background: var(--bg-surface);
-      color: var(--text);
-      font-size: 13px;
-      font-weight: 700;
-      cursor: pointer;
-      transition: transform 0.12s ease, border-color 0.15s ease;
+      display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+      padding: 10px 14px; border-radius: var(--radius-sm); border: 1px solid var(--border);
+      background: var(--bg-surface); color: var(--text); font-size: 13px; font-weight: 700; cursor: pointer;
     }
-    .btn:active { transform: scale(0.98); }
-    .btn-primary {
-      background: linear-gradient(135deg, var(--emerald), var(--cyan));
-      color: #041016;
-      border: none;
-    }
-    .btn-danger {
-      background: rgba(244, 63, 94, 0.14);
-      border-color: rgba(244, 63, 94, 0.42);
-      color: #fda4af;
-    }
+    .btn-primary { background: linear-gradient(135deg, var(--emerald), var(--cyan)); color: #041016; border: none; }
+    .btn-danger { background: rgba(244, 63, 94, 0.14); border-color: rgba(244, 63, 94, 0.42); color: #fda4af; }
     .btn-sm { padding: 7px 11px; font-size: 12px; }
 
     .slider-row { display: flex; flex-direction: column; gap: 4px; }
     .slider-head { display: flex; justify-content: space-between; font-size: 12px; color: var(--text-sec); }
     input[type="range"] { accent-color: var(--emerald); width: 100%; }
 
-    .ex-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      padding: 15px;
-      display: flex;
-      flex-direction: column;
-      gap: 11px;
-    }
-    .ex-metrics {
-      display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 8px;
-    }
+    .ex-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 15px; display: flex; flex-direction: column; gap: 11px; }
+    .ex-metrics { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
     @media (max-width: 560px) { .ex-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-    .metric-cell {
-      background: var(--bg-input);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-sm);
-      padding: 9px;
-      text-align: center;
-    }
+    .metric-cell { background: var(--bg-input); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 9px; text-align: center; }
     .metric-val { display: block; font-size: 14px; font-weight: 800; }
     .metric-lbl { display: block; font-size: 10px; color: var(--text-sec); text-transform: uppercase; margin-top: 2px; }
 
-    .thumb-box {
-      position: relative;
-      width: 100%;
-      aspect-ratio: 16 / 9;
-      border-radius: var(--radius-md);
-      overflow: hidden;
-      border: 1px solid var(--border);
-      background: #050811;
-      cursor: pointer;
-    }
+    .thumb-box { position: relative; width: 100%; aspect-ratio: 16 / 9; border-radius: var(--radius-md); overflow: hidden; border: 1px solid var(--border); background: #050811; cursor: pointer; }
     .thumb-box img { width: 100%; height: 100%; object-fit: cover; display: block; }
-    .play-overlay {
-      position: absolute;
-      inset: 0;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      gap: 6px;
-      background: rgba(5, 8, 15, 0.45);
-    }
-    .play-circle {
-      width: 54px;
-      height: 54px;
-      border-radius: 999px;
-      display: grid;
-      place-items: center;
-      background: linear-gradient(135deg, var(--emerald), var(--cyan));
-      color: #041016;
-      font-weight: 900;
-      font-size: 18px;
-    }
+    .play-overlay { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; background: rgba(5, 8, 15, 0.45); }
+    .play-circle { width: 54px; height: 54px; border-radius: 999px; display: grid; place-items: center; background: linear-gradient(135deg, var(--emerald), var(--cyan)); color: #041016; font-weight: 900; font-size: 18px; }
 
-    .chart-panel {
-      position: relative;
-      background: linear-gradient(180deg, rgba(7, 13, 24, 0.96), rgba(11, 19, 34, 0.92));
-      border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      padding: 13px;
-    }
-    .chart-tooltip {
-      margin-top: 6px;
-      font-size: 11.5px;
-      color: var(--cyan);
-      min-height: 18px;
-    }
-    .delta-pill {
-      padding: 3px 9px;
-      border-radius: 999px;
-      font-size: 11px;
-      font-weight: 800;
-      background: rgba(16, 185, 129, 0.14);
-      color: #6ee7b7;
-      border: 1px solid rgba(16, 185, 129, 0.35);
-    }
+    .chart-panel { position: relative; background: linear-gradient(180deg, rgba(7, 13, 24, 0.96), rgba(11, 19, 34, 0.92)); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 13px; }
+    .chart-tooltip { margin-top: 6px; font-size: 11.5px; color: var(--cyan); min-height: 18px; }
+    .delta-pill { padding: 3px 9px; border-radius: 999px; font-size: 11px; font-weight: 800; background: rgba(16, 185, 129, 0.14); color: #6ee7b7; border: 1px solid rgba(16, 185, 129, 0.35); }
 
-    .mindset-hero {
-      position: relative;
-      overflow: hidden;
-      border-radius: var(--radius-xl);
-      border: 1px solid var(--border-cyan);
-      min-height: 290px;
-      display: flex;
-      flex-direction: column;
-      justify-content: flex-end;
-      padding: 22px;
-      background-size: cover;
-      background-position: center;
-    }
-    .mindset-hero::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(180deg, rgba(5, 8, 15, 0.18) 0%, rgba(5, 8, 15, 0.72) 52%, rgba(5, 8, 15, 0.96) 100%);
-    }
+    .mindset-hero { position: relative; overflow: hidden; border-radius: var(--radius-xl); border: 1px solid var(--border-cyan); min-height: 290px; display: flex; flex-direction: column; justify-content: flex-end; padding: 22px; background-size: cover; background-position: center; }
+    .mindset-hero::before { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(5, 8, 15, 0.18) 0%, rgba(5, 8, 15, 0.72) 52%, rgba(5, 8, 15, 0.96) 100%); }
     .mindset-content { position: relative; z-index: 1; display: flex; flex-direction: column; gap: 10px; }
 
-    .hydration-banner {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      padding: 13px 15px;
-      border-radius: var(--radius-lg);
-      background: linear-gradient(135deg, rgba(14, 116, 144, 0.24), rgba(16, 185, 129, 0.14));
-      border: 1px solid var(--border-cyan);
-    }
+    .hydration-banner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding: 13px 15px; border-radius: var(--radius-lg); background: linear-gradient(135deg, rgba(14, 116, 144, 0.24), rgba(16, 185, 129, 0.14)); border: 1px solid var(--border-cyan); }
 
-    .meal-card {
-      background: var(--bg-input);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-    }
+    .meal-card { background: var(--bg-input); border: 1px solid var(--border); border-radius: var(--radius-lg); overflow: hidden; display: flex; flex-direction: column; }
     .meal-img { width: 100%; height: 175px; object-fit: cover; display: block; }
     .meal-body { padding: 13px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
-    .strategy-box {
-      background: rgba(16, 185, 129, 0.08);
-      border: 1px solid rgba(16, 185, 129, 0.25);
-      border-radius: var(--radius-sm);
-      padding: 9px 10px;
-      font-size: 11.5px;
-      color: #cbd5e1;
-    }
-    .swap-box {
-      background: rgba(56, 189, 248, 0.08);
-      border-left: 3px solid var(--cyan);
-      padding: 8px 10px;
-      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
-      font-size: 11.5px;
-      color: #cbd5e1;
-    }
+    .strategy-box { background: rgba(16, 185, 129, 0.08); border: 1px solid rgba(16, 185, 129, 0.25); border-radius: var(--radius-sm); padding: 9px 10px; font-size: 11.5px; color: #cbd5e1; }
+    .swap-box { background: rgba(56, 189, 248, 0.08); border-left: 3px solid var(--cyan); padding: 8px 10px; border-radius: 0 var(--radius-sm) var(--radius-sm) 0; font-size: 11.5px; color: #cbd5e1; }
 
     .bottom-nav {
-      position: fixed;
-      left: 50%;
-      bottom: 12px;
-      transform: translateX(-50%);
-      width: min(840px, calc(100% - 24px));
-      z-index: 40;
-      background: rgba(8, 13, 24, 0.95);
-      backdrop-filter: blur(14px);
-      border: 1px solid var(--border);
-      border-radius: 18px;
-      padding: 7px;
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 6px;
+      position: fixed; left: 50%; bottom: 12px; transform: translateX(-50%); width: min(840px, calc(100% - 24px)); z-index: 40;
+      background: rgba(8, 13, 24, 0.95); backdrop-filter: blur(14px); border: 1px solid var(--border); border-radius: 18px; padding: 7px;
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px;
     }
-    .nav-btn {
-      padding: 10px 6px;
-      border-radius: 12px;
-      border: 1px solid transparent;
-      background: transparent;
-      color: var(--text-sec);
-      font-size: 12px;
-      font-weight: 800;
-      cursor: pointer;
-    }
-    .nav-btn.active {
-      background: rgba(16, 185, 129, 0.16);
-      border-color: var(--border-emerald);
-      color: #6ee7b7;
-    }
+    .nav-btn { padding: 10px 6px; border-radius: 12px; border: 1px solid transparent; background: transparent; color: var(--text-sec); font-size: 12px; font-weight: 800; cursor: pointer; }
+    .nav-btn.active { background: rgba(16, 185, 129, 0.16); border-color: var(--border-emerald); color: #6ee7b7; }
 
-    .timer-bar {
-      position: fixed;
-      right: 16px;
-      bottom: 84px;
-      z-index: 45;
-      background: var(--bg-card);
-      border: 1px solid var(--border-cyan);
-      border-radius: 999px;
-      padding: 8px 14px;
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      box-shadow: 0 14px 30px rgba(0, 0, 0, 0.5);
-    }
-
-    .modal-backdrop {
-      position: fixed;
-      inset: 0;
-      z-index: 70;
-      background: rgba(2, 6, 17, 0.88);
-      backdrop-filter: blur(6px);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 14px;
-    }
-    .modal-card {
-      width: 100%;
-      max-width: 840px;
-      max-height: 90vh;
-      overflow-y: auto;
-      background: var(--bg-surface);
-      border: 1px solid var(--border-emerald);
-      border-radius: var(--radius-xl);
-      padding: 18px;
-    }
-
-    .toast {
-      position: fixed;
-      left: 50%;
-      bottom: 86px;
-      transform: translateX(-50%);
-      z-index: 90;
-      background: #0f172a;
-      color: #f8fafc;
-      border: 1px solid var(--border-emerald);
-      border-radius: 999px;
-      padding: 9px 16px;
-      font-size: 12.5px;
-      font-weight: 700;
-      white-space: nowrap;
-      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
-    }
+    .timer-bar { position: fixed; right: 16px; bottom: 84px; z-index: 45; background: var(--bg-card); border: 1px solid var(--border-cyan); border-radius: 999px; padding: 8px 14px; display: flex; align-items: center; gap: 10px; }
+    .modal-backdrop { position: fixed; inset: 0; z-index: 70; background: rgba(2, 6, 17, 0.88); backdrop-filter: blur(6px); display: flex; align-items: center; justify-content: center; padding: 14px; }
+    .modal-card { width: 100%; max-width: 840px; max-height: 90vh; overflow-y: auto; background: var(--bg-surface); border: 1px solid var(--border-emerald); border-radius: var(--radius-xl); padding: 18px; }
+    .toast { position: fixed; left: 50%; bottom: 86px; transform: translateX(-50%); z-index: 90; background: #0f172a; color: #f8fafc; border: 1px solid var(--border-emerald); border-radius: 999px; padding: 9px 16px; font-size: 12.5px; font-weight: 700; white-space: nowrap; }
   </style>
 </head>
 <body>
@@ -451,9 +186,6 @@
     <section id="login-view" class="card stack">
       <span class="badge badge-cyan" style="align-self:flex-start;">Acceso Clínico · Dispositivo Único</span>
       <h1 style="font-size:22px;font-weight:900;">Portal del Atleta</h1>
-      <p style="font-size:13px;color:var(--text-sec);">
-        Ingresa tu correo y código una sola vez. Tu acceso quedará vinculado a este dispositivo.
-      </p>
       <div class="grid-2">
         <div>
           <label class="label" for="login-email">Correo electrónico</label>
@@ -464,9 +196,7 @@
           <input id="login-code" type="text" class="input mono" value="IM-5RP3N6" style="text-transform:uppercase;" />
         </div>
       </div>
-      <div style="font-size:12px;color:var(--text-sec);">
-        Firma de equipo: <strong id="login-device-id" class="mono" style="color:#6ee7b7;"></strong>
-      </div>
+      <div style="font-size:12px;color:var(--text-sec);">Firma de equipo: <strong id="login-device-id" class="mono" style="color:#6ee7b7;"></strong></div>
       <button type="button" id="btn-login" class="btn btn-primary">Vincular dispositivo e ingresar</button>
       <div id="install-hint" style="font-size:12px;color:var(--text-sec);"></div>
     </section>
@@ -486,13 +216,12 @@
               <p style="font-size:12.5px;color:var(--text-sec);">Toca o pasa el cursor sobre los puntos para inspeccionar métricas exactas.</p>
             </div>
             <div style="display:flex;flex-wrap:wrap;gap:7px;">
-              <input id="weight-input" type="number" step="0.1" class="input tabular" style="width:105px;" placeholder="Peso kg" aria-label="Peso kg" />
-              <input id="waist-input" type="number" step="0.5" class="input tabular" style="width:105px;" placeholder="Cintura cm" aria-label="Cintura cm" />
+              <input id="weight-input" type="number" step="0.1" class="input tabular" style="width:105px;" placeholder="Peso kg" />
+              <input id="waist-input" type="number" step="0.5" class="input tabular" style="width:105px;" placeholder="Cintura cm" />
               <button type="button" id="btn-save-body" class="btn btn-primary btn-sm">Registrar</button>
               <button type="button" id="btn-share-progress" class="btn btn-sm" style="border-color:var(--border-cyan);color:#7dd3fc;">Compartir Progreso</button>
             </div>
           </div>
-
           <div class="grid-2">
             <div id="chart-dual-wrap" class="chart-panel"></div>
             <div id="chart-radar-wrap" class="chart-panel"></div>
@@ -530,7 +259,7 @@
               <p id="nutrition-window-label" style="font-size:12.5px;color:var(--text-sec);"></p>
             </div>
             <div style="display:flex;flex-wrap:wrap;gap:7px;align-items:center;">
-              <select id="nutrition-goal-select" class="select" style="width:auto;min-width:210px;" aria-label="Objetivo nutricional">
+              <select id="nutrition-goal-select" class="select" style="width:auto;min-width:210px;">
                 <option value="recomposicion">Recomposición / Mantenimiento</option>
                 <option value="deficit">Déficit controlado</option>
                 <option value="superavit">Aumento / Superávit limpio</option>
@@ -582,7 +311,7 @@
   <div id="master-modal" class="modal-backdrop hidden">
     <div class="modal-card stack">
       <div style="display:flex;justify-content:space-between;align-items:center;">
-        <h3 style="font-size:17px;font-weight:900;">Panel Maestro · Base_AppSheet &amp; GitHub</h3>
+        <h3 style="font-size:17px;font-weight:900;">Panel Maestro · Input_Crudo, Base_AppSheet &amp; GitHub</h3>
         <button type="button" id="master-close" class="btn btn-sm">Cerrar</button>
       </div>
 
@@ -595,10 +324,7 @@
         </div>
         <div class="grid-3">
           <input id="m-code-input" type="text" class="input mono" style="text-transform:uppercase;" placeholder="Código" />
-          <select id="m-status-select" class="select">
-            <option value="activo">Activo</option>
-            <option value="suspendido">Suspendido</option>
-          </select>
+          <select id="m-status-select" class="select"><option value="activo">Activo</option><option value="suspendido">Suspendido</option></select>
           <button type="button" id="m-save-access" class="btn">Guardar Acceso</button>
         </div>
         <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;">
@@ -619,29 +345,17 @@
             <select id="m-slot-select" class="select">
               <option>RAMP 1</option><option>RAMP 2</option><option>RAMP 3</option>
               <option selected>Principal 1</option><option>Principal 2</option><option>Principal 3</option>
-              <option>Principal 4</option><option>Principal 5</option><option>Principal 6</option>
-              <option>Cooldown</option>
+              <option>Principal 4</option><option>Principal 5</option><option>Principal 6</option><option>Cooldown</option>
             </select>
           </div>
-          <div>
-            <label class="label" for="m-replace-select">Ejercicio a sustituir</label>
-            <select id="m-replace-select" class="select"></select>
-          </div>
-          <div>
-            <label class="label" for="m-vector-select">Vector Biomecánico (6)</label>
-            <select id="m-vector-select" class="select"></select>
-          </div>
-          <div>
-            <label class="label" for="m-exercise-select">Ejercicio nuevo</label>
-            <select id="m-exercise-select" class="select"></select>
-          </div>
+          <div><label class="label" for="m-replace-select">Ejercicio a sustituir</label><select id="m-replace-select" class="select"></select></div>
+          <div><label class="label" for="m-vector-select">Vector Biomecánico (6)</label><select id="m-vector-select" class="select"></select></div>
+          <div><label class="label" for="m-exercise-select">Ejercicio nuevo</label><select id="m-exercise-select" class="select"></select></div>
           <div>
             <label class="label" for="m-rir-select">RIR Objetivo</label>
             <select id="m-rir-select" class="select">
-              <option value="4">RIR 4 (RPE 6)</option>
-              <option value="3">RIR 3 (RPE 7)</option>
-              <option value="2" selected>RIR 2 (RPE 8)</option>
-              <option value="1">RIR 1 (RPE 9)</option>
+              <option value="4">RIR 4 (RPE 6)</option><option value="3">RIR 3 (RPE 7)</option>
+              <option value="2" selected>RIR 2 (RPE 8)</option><option value="1">RIR 1 (RPE 9)</option>
             </select>
           </div>
         </div>
@@ -650,25 +364,28 @@
       </div>
 
       <div class="card stack">
-        <span class="label" style="color:var(--amber);">3. Google Sheets (/exec) &amp; Editor GitHub</span>
+        <span class="label" style="color:var(--amber);">3. Google Sheets (/exec) &amp; Editor GitHub en Vivo</span>
         <div class="grid-2">
           <input id="m-exec-url" type="url" class="input mono" placeholder="https://script.google.com/macros/s/.../exec" />
-          <button type="button" id="m-sync-sheets" class="btn">Sincronizar Base_AppSheet</button>
+          <button type="button" id="m-sync-sheets" class="btn">Sincronizar Toda la Hoja</button>
         </div>
         <div id="m-sync-status" class="mono" style="font-size:11.5px;color:var(--cyan);"></div>
         <div class="grid-2">
-          <input id="gh-repo" type="text" class="input mono" placeholder="usuario/repositorio" />
+          <input id="gh-repo" type="text" class="input mono" placeholder="ALTUS-LAB110/ALTUS-RC" />
           <input id="gh-token" type="password" class="input mono" placeholder="GitHub Token (solo al publicar)" />
         </div>
-        <select id="gh-block-select" class="select">
-          <option value="modules/programa.js">modules/programa.js</option>
-          <option value="modules/control.js">modules/control.js</option>
-          <option value="modules/mindset.js">modules/mindset.js</option>
-          <option value="modules/nutricion.js">modules/nutricion.js</option>
-          <option value="config/acceso_usuarios.json">config/acceso_usuarios.json</option>
-          <option value="index.html">index.html</option>
-        </select>
-        <textarea id="gh-block-editor" class="textarea mono" rows="6"></textarea>
+        <div class="grid-2">
+          <select id="gh-block-select" class="select">
+            <option value="index.html">index.html (HTML completo en vivo)</option>
+            <option value="modules/programa.js">modules/programa.js</option>
+            <option value="modules/control.js">modules/control.js</option>
+            <option value="modules/mindset.js">modules/mindset.js</option>
+            <option value="modules/nutricion.js">modules/nutricion.js</option>
+            <option value="config/acceso_usuarios.json">config/acceso_usuarios.json</option>
+          </select>
+          <button type="button" id="gh-load-live-btn" class="btn">Cargar archivo desde GitHub</button>
+        </div>
+        <textarea id="gh-block-editor" class="textarea mono" rows="10"></textarea>
         <button type="button" id="gh-publish-btn" class="btn btn-primary">Publicar en GitHub (GET sha → PUT Base64)</button>
       </div>
     </div>
@@ -683,73 +400,60 @@
 
   <script>
     (function () {
-      const STORAGE_KEY = "altus_lab_complete_v1";
+      const STORAGE_KEY = "altus_lab_complete_v2";
       const MASTER_PINS = ["2026", "ADMIN-2026"];
       const MASTER_CODE = "ALTUS-MASTER";
       const DEFAULT_EXEC = "https://script.google.com/macros/s/AKfycbxw0eMOhjTeX-esbU7fMWwK81wiGejo_xHFGLph3T4yN--riNtXyDwvYfGyqckaRpXS/exec";
 
       const VECTORS = {
-        "Dominante de rodilla": [
-          { name: "Sentadilla Profunda con Barra", sets: 4, reps: "8-10 reps", rest: 120, kg: 72.5, ytId: "ultWZbUMPL8", note: "Descenso controlado y rodillas alineadas con la punta del pie." },
-          { name: "Prensa Inclinada 45°", sets: 3, reps: "10-12 reps", rest: 90, kg: 115, ytId: "IZxyjW7MPJQ", note: "Sacro pegado al respaldo; rango profundo sin rebote." }
-        ],
-        "Bisagra de cadera": [
-          { name: "Peso Muerto Rumano con Barra", sets: 4, reps: "8-10 reps", rest: 120, kg: 65, ytId: "JCXUYuzwNrM", note: "Cadera atrás manteniendo columna neutra y tensión isquiotibial." },
-          { name: "Hip Thrust con Barra", sets: 3, reps: "8-12 reps", rest: 90, kg: 100, ytId: "SEdqffb106M", note: "Extensión completa con pausa de 1s." }
-        ],
-        "Empuje horizontal": [
-          { name: "Press de Banca Plano con Barra", sets: 3, reps: "8-10 reps", rest: 90, kg: 60, ytId: "rT7DgCr-3pg", note: "Escápulas retraídas y trayectoria limpia." }
-        ],
-        "Empuje vertical": [
-          { name: "Press Militar Sentado con Mancuernas", sets: 3, reps: "10-12 reps", rest: 90, kg: 18, ytId: "qEwKCR5JCog", note: "Costillas selladas y bloqueo sin encoger trapecio." }
-        ],
-        "Tracción horizontal": [
-          { name: "Remo con Apoyo al Pecho", sets: 3, reps: "10-12 reps", rest: 90, kg: 45, ytId: "GZbfZ033f74", note: "Tracción desde el codo con pausa final." }
-        ],
-        "Tracción vertical": [
-          { name: "Jalón al Pecho en Polea Alta", sets: 3, reps: "10-12 reps", rest: 90, kg: 55, ytId: "CAwf7n6Luuc", note: "Pecho alto y control excéntrico de 3 segundos." }
-        ]
-      };
-
-      const RAMP_POOL = {
-        "RAMP 1": { vector: "Dominante de rodilla", name: "Movilidad de Tobillo y Rodilla (Pie)", sets: 2, reps: "12 / lado", rest: 45, kg: 0, ytId: "IikP_teeLkI", note: "Talón firme en el piso y control articular." },
-        "RAMP 2": { vector: "Tracción horizontal", name: "Gato–Camello Controlado + Respiración", sets: 2, reps: "10 ciclos", rest: 30, kg: 0, ytId: "kqnua4rHVVA", note: "Articula vértebra por vértebra." },
-        "RAMP 3": { vector: "Bisagra de cadera", name: "Puente Glúteo con Banda Elástica", sets: 2, reps: "15 reps", rest: 45, kg: 0, ytId: "OUgsJ8-Vi0E", note: "Activación glútea sin compensación lumbar." },
-        "Cooldown": { vector: "Empuje vertical", name: "Bloque Mitocondrial Post-Fuerza + Respiración Nasal", sets: 1, reps: "12 min Z2", rest: 0, ytId: "inpok4MKVLM", note: "Inhala 4s / exhala 6s por nariz para bajar tono simpático." }
+        "Dominante de rodilla": [{ name: "Sentadilla Profunda con Barra", sets: 4, reps: "8-10 reps", rest: 120, kg: 72.5, ytId: "ultWZbUMPL8", note: "Descenso controlado y rodillas alineadas." }],
+        "Bisagra de cadera": [{ name: "Peso Muerto Rumano con Barra", sets: 4, reps: "8-10 reps", rest: 120, kg: 65, ytId: "JCXUYuzwNrM", note: "Cadera atrás manteniendo columna neutra." }],
+        "Empuje horizontal": [{ name: "Press de Banca Plano con Barra", sets: 3, reps: "8-10 reps", rest: 90, kg: 60, ytId: "rT7DgCr-3pg", note: "Escápulas retraídas y trayectoria limpia." }],
+        "Empuje vertical": [{ name: "Press Militar Sentado con Mancuernas", sets: 3, reps: "10-12 reps", rest: 90, kg: 18, ytId: "qEwKCR5JCog", note: "Costillas selladas." }],
+        "Tracción horizontal": [{ name: "Remo con Apoyo al Pecho", sets: 3, reps: "10-12 reps", rest: 90, kg: 45, ytId: "GZbfZ033f74", note: "Tracción desde el codo." }],
+        "Tracción vertical": [{ name: "Jalón al Pecho en Polea Alta", sets: 3, reps: "10-12 reps", rest: 90, kg: 55, ytId: "CAwf7n6Luuc", note: "Pecho alto y control excéntrico." }]
       };
 
       const NUTRITION_STRATEGIES = {
-        recomposicion: { window: "Ventana 12:12 · Anclada a tu sesión (3–4 tomas)", hydration: "350–500 ml de agua + pizca de sodio 20 min antes de comer o entrenar." },
-        deficit: { window: "Ventana 14:10 · Control de apetito y sensibilidad glucémica", hydration: "400–500 ml de agua 20 min antes de la comida principal." },
-        superavit: { window: "Ventana abierta · Densidad energética sin pesadez gástrica", hydration: "250–350 ml de agua 20 min antes de la sesión." }
+        recomposicion: { window: "Ventana 12:12 · Anclada a tu sesión", hydration: "350–500 ml de agua + pizca de sodio 20 min antes." },
+        deficit: { window: "Ventana 14:10 · Control de apetito", hydration: "400–500 ml de agua 20 min antes de la comida principal." },
+        superavit: { window: "Ventana abierta · Densidad energética", hydration: "250–350 ml de agua 20 min antes." }
       };
 
       const MINDSET_CARDS = [
-        { pillar: "Identidad & Adherencia", quote: "La báscula mide el momento; tu constancia construye la forma.", body: "El glucógeno y el agua fluctúan a diario. Cuando sostienes la calidad de tus series y tu proteína, la composición cambia.", photo: "https://images.unsplash.com/photo-1549060279-7e168fcee0c2?auto=format&fit=crop&w=1200&q=75" },
-        { pillar: "Autonomía & Precisión", quote: "Dejar repeticiones en reserva no es frenar: es comprar la siguiente sesión.", body: "La precisión vence al ego y protege el volumen útil de la semana.", photo: "https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&w=1200&q=75" },
-        { pillar: "Competencia & Ritmo", quote: "No necesitas perfección hoy; necesitas volver a ejecutar mañana.", body: "La recomposición corporal es un acumulado de semanas limpias.", photo: "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&w=1200&q=75" }
+        { pillar: "Identidad & Adherencia", quote: "La báscula mide el momento; tu constancia construye la forma.", body: "El glucógeno y el agua fluctúan a diario.", photo: "https://images.unsplash.com/photo-1549060279-7e168fcee0c2?auto=format&fit=crop&w=1200&q=75" },
+        { pillar: "Autonomía & Precisión", quote: "Dejar repeticiones en reserva compra la siguiente sesión.", body: "La precisión vence al ego.", photo: "https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&w=1200&q=75" }
       ];
 
       const MEAL_PHOTOS = [
         "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=900&q=75",
         "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=75",
-        "https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=900&q=75",
-        "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=75"
+        "https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=900&q=75"
       ];
 
-      function defaultSlots() {
-        const mains = [
-          ["Principal 1", "Dominante de rodilla", 0, 2],
-          ["Principal 2", "Bisagra de cadera", 0, 2],
-          ["Principal 3", "Empuje horizontal", 0, 2],
-          ["Principal 4", "Empuje vertical", 0, 2],
-          ["Principal 5", "Tracción vertical", 0, 2]
-        ];
-        return [
-          ...["RAMP 1", "RAMP 2", "RAMP 3"].map((slot) => ({ slot, rirNum: 4, ...RAMP_POOL[slot] })),
-          ...mains.map(([slot, vector, i, rirNum]) => ({ slot, vector, rirNum, ...VECTORS[vector][i] })),
-          { slot: "Cooldown", rirNum: 5, ...RAMP_POOL["Cooldown"] }
-        ];
+      function emptyUserTemplate(email, nombre = "") {
+        return {
+          email: String(email || "").trim().toLowerCase(),
+          code: "IM-5RP3N6",
+          status: "activo",
+          boundDevice: "",
+          nombre: nombre || email,
+          tallaCm: 0,
+          entorno: "Sin definir",
+          semanaLabel: "",
+          selectedDate: "2026-12-22",
+          readiness: { sueno: 4, fatiga: 2, doms: 2, estres: 2 },
+          historyLoad: [{ label: "Actual", tonelaje: 0, hipertrofico: 0, densidad: 0, min: 60 }],
+          weeklyWeights: [{ label: "Actual", peso: 0, cintura: 0 }],
+          habits: [
+            { text: "Agua + electrolitos 20 min antes de entrenar", done: true },
+            { text: "Proteína distribuida en 3-4 comidas", done: true },
+            { text: "Sueño reparador ≥ 7.5 h", done: false }
+          ],
+          sheetRows: [],
+          slots: [],
+          noDataForDate: false
+        };
       }
 
       const DEFAULT_STATE = {
@@ -763,99 +467,50 @@
         execUrl: DEFAULT_EXEC,
         ghRepo: "ALTUS-LAB110/ALTUS-RC",
         sheetEmails: ["gderranta@gmail.com"],
+        remoteMindset: [],
         repoFiles: {
           "modules/programa.js": "export const PROGRAMA = { tab: 'Base_AppSheet', autoRegulate: true };",
           "modules/control.js": "export const CONTROL = { charts: ['dual', 'radar', 'density', 'weight'] };",
           "modules/mindset.js": "export const MINDSET = { dailyRotation: true, shareCard: true };",
           "modules/nutricion.js": "export const NUTRICION = { proteinTarget: 2.0, preHydrationMinutes: 20 };",
-          "config/acceso_usuarios.json": "{}",
-          "index.html": "<!-- Shell principal ALTUS LAB -->"
+          "config/acceso_usuarios.json": "{}"
         },
         users: {
-          gerardo: {
-            email: "gderranta@gmail.com",
-            code: "IM-5RP3N6",
-            status: "activo",
-            boundDevice: "",
-            nombre: "Gerardo Derrant Avalos",
+          gerardo: Object.assign(emptyUserTemplate("gderranta@gmail.com", "Gerardo Derrant Avalos"), {
             tallaCm: 170,
             entorno: "Gimnasio Comercial",
-            fechaInicio: "2026-08-17",
-            selectedDate: "2026-12-23",
-            readiness: { sueno: 4, fatiga: 2, doms: 2, estres: 1 },
-            historyLoad: [
-              { label: "S17", tonelaje: 4120, hipertrofico: 3850, densidad: 69, min: 60 },
-              { label: "S18", tonelaje: 4380, hipertrofico: 4100, densidad: 73, min: 60 },
-              { label: "S19", tonelaje: 4510, hipertrofico: 4240, densidad: 75, min: 60 },
-              { label: "S20", tonelaje: 4690, hipertrofico: 4410, densidad: 78, min: 60 }
-            ],
-            weeklyWeights: [
-              { label: "S17", peso: 90.2, cintura: 104.0 },
-              { label: "S18", peso: 89.7, cintura: 103.5 },
-              { label: "S19", peso: 89.2, cintura: 102.8 },
-              { label: "S20", peso: 88.8, cintura: 102.0 }
-            ],
-            habits: [
-              { text: "Agua + electrolitos 20 min antes de entrenar", done: true },
-              { text: "Proteína distribuida en 3-4 comidas", done: true },
-              { text: "Sueño reparador ≥ 7.5 h", done: false }
-            ],
-            sheetRows: [],
-            slots: defaultSlots(),
-            noDataForDate: false
-          }
+            weeklyWeights: [{ label: "Actual", peso: 88.8, cintura: 102.0 }]
+          })
         }
       };
 
       let state = loadState();
-      let timerInterval = null;
-      let timerRemaining = 0;
-      let hydrationInterval = null;
-      let hydrationRemaining = 1200;
-      let deferredPrompt = null;
+      let timerInterval = null, timerRemaining = 0, hydrationInterval = null, hydrationRemaining = 1200, deferredPrompt = null;
 
-      window.addEventListener("beforeinstallprompt", (e) => {
-        e.preventDefault();
-        deferredPrompt = e;
-        const hint = document.getElementById("install-hint");
-        if (hint) hint.textContent = "Instalación disponible en este dispositivo.";
-      });
+      window.addEventListener("beforeinstallprompt", (e) => { e.preventDefault(); deferredPrompt = e; });
 
       function loadState() {
         try {
           const raw = localStorage.getItem(STORAGE_KEY);
           if (!raw) return structuredClone(DEFAULT_STATE);
-          const parsed = JSON.parse(raw);
-          return Object.assign(structuredClone(DEFAULT_STATE), parsed, {
-            execUrl: parsed.execUrl || DEFAULT_EXEC,
-            ghRepo: parsed.ghRepo || "ALTUS-LAB110/ALTUS-RC",
-            sheetEmails: Array.isArray(parsed.sheetEmails) && parsed.sheetEmails.length ? parsed.sheetEmails : ["gderranta@gmail.com"],
-            repoFiles: Object.assign(structuredClone(DEFAULT_STATE.repoFiles), parsed.repoFiles || {})
+          const p = JSON.parse(raw);
+          return Object.assign(structuredClone(DEFAULT_STATE), p, {
+            execUrl: p.execUrl || DEFAULT_EXEC,
+            ghRepo: p.ghRepo || "ALTUS-LAB110/ALTUS-RC",
+            repoFiles: Object.assign(structuredClone(DEFAULT_STATE.repoFiles), p.repoFiles || {})
           });
-        } catch {
-          return structuredClone(DEFAULT_STATE);
-        }
+        } catch { return structuredClone(DEFAULT_STATE); }
       }
-
-      function saveState() {
-        try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch {}
-      }
-
-      function getUser() {
-        return state.users[state.activeUserKey] || Object.values(state.users)[0];
-      }
-
+      function saveState() { try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch {} }
+      function getUser() { return state.users[state.activeUserKey] || Object.values(state.users)[0]; }
       function toast(msg) {
-        const el = document.createElement("div");
-        el.className = "toast";
-        el.textContent = msg;
-        document.body.appendChild(el);
-        setTimeout(() => el.remove(), 2600);
+        const el = document.createElement("div"); el.className = "toast"; el.textContent = msg;
+        document.body.appendChild(el); setTimeout(() => el.remove(), 2600);
       }
 
       function normDate(val) {
         if (!val) return "";
-        const s = String(val).trim();
+        const s = String(val).replace(/\/+/g, "/").trim();
         if (/^\d{4}-\d{2}-\d{2}/.test(s)) return s.slice(0, 10);
         const m = s.match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})$/);
         if (m) return `${m[3]}-${m[2].padStart(2, "0")}-${m[1].padStart(2, "0")}`;
@@ -865,17 +520,18 @@
       function extractYtId(urlOrId) {
         const s = String(urlOrId || "").trim();
         if (/^[A-Za-z0-9_-]{11}$/.test(s)) return s;
-        const m = s.match(/(?:v=|youtu\.be\/|embed\/)([A-Za-z0-9_-]{11})/);
-        return m ? m[1] : "IikP_teeLkI";
+        const m = s.match(/(?:v=|youtu\.be\/|embed\/|shorts\/)([A-Za-z0-9_-]{11})/);
+        return m ? m[1] : "";
       }
 
-      function resolveActiveWeekNum(user, isoDate) {
-        const p = String(isoDate || "").split("-").map(Number);
-        const s = String(user.fechaInicio || "2026-08-17").split("-").map(Number);
-        if (p.length !== 3 || s.length !== 3 || p.some(Number.isNaN) || s.some(Number.isNaN)) return 20;
-        const dCur = Date.UTC(p[0], p[1] - 1, p[2]);
-        const dStart = Date.UTC(s[0], s[1] - 1, s[2]);
-        return Math.max(1, Math.min(30, Math.floor(Math.floor((dCur - dStart) / 86400000) / 7) + 1));
+      function ensureUserByEmail(email, name = "") {
+        const em = String(email || "").trim().toLowerCase();
+        if (!em) return null;
+        const ex = Object.keys(state.users).find((k) => state.users[k].email.toLowerCase() === em);
+        if (ex) { if (name) state.users[ex].nombre = name; return ex; }
+        const key = em.replace(/[^a-z0-9]/g, "_") || "atleta";
+        state.users[key] = emptyUserTemplate(em, name || em);
+        return key;
       }
 
       function calcReadiness(r) {
@@ -885,422 +541,120 @@
         return { score, tier: "low", label: "Descarga", badge: "badge-rose", setsDelta: -1, rirShift: 2, loadFactor: 0.9 };
       }
 
-      function ensureUserByEmail(email, name = "") {
-        const em = String(email || "").trim().toLowerCase();
-        if (!em) return null;
-        const existingKey = Object.keys(state.users).find((k) => state.users[k].email.toLowerCase() === em);
-        if (existingKey) {
-          if (name) state.users[existingKey].nombre = name;
-          return existingKey;
-        }
-        const safeKey = em.replace(/[^a-z0-9]/g, "_") || "atleta";
-        const key = state.users[safeKey] ? `${safeKey}_${Date.now().toString(36)}` : safeKey;
-        state.users[key] = Object.assign(structuredClone(DEFAULT_STATE.users.gerardo), {
-          email: em,
-          nombre: name || em,
-          code: "IM-5RP3N6",
-          boundDevice: "",
-          sheetRows: [],
-          slots: defaultSlots()
-        });
-        return key;
-      }
-
       function mapSheetRowsToSlots(rows, user, dateISO) {
         const targetDate = normDate(dateISO);
-        const weekNum = resolveActiveWeekNum(user, targetDate);
-
-        let matched = rows.filter((r) => normDate(r.fecha__asignada || r.fecha_asignada || r.fecha) === targetDate);
-        if (!matched.length) {
-          matched = rows.filter((r) => String(r.semana_numero || r.semana || "").replace(/\D+/g, "") === String(weekNum));
-        }
-
-        if (!matched.length) {
-          user.noDataForDate = true;
-          return;
-        }
+        let matched = targetDate ? rows.filter((r) => normDate(r.fecha__asignada || r.fecha_asignada || r.fecha) === targetDate) : rows;
+        if (!matched.length) matched = rows;
+        if (!matched.length) { user.noDataForDate = true; user.slots = []; return; }
 
         user.noDataForDate = false;
-        user.slots = matched.map((r, i) => {
-          const pauseRaw = String(r.pausa || "90").replace(/\D+/g, "");
-          const setsRaw = Number(r.series) || 3;
-          const kgRaw = Number(r.peso_kg) || 0;
-          return {
-            _row: r._row || 0,
-            slot: r.bloque || r.sesion_abc || `Bloque ${i + 1}`,
-            vector: r.musculo_enfoque || "Base_AppSheet",
-            name: r.ejercicio || `Ejercicio ${i + 1}`,
-            sets: setsRaw,
-            reps: r.reps_programadas || "10 reps",
-            rest: Number(pauseRaw) || 90,
-            kg: kgRaw,
-            rirNum: 2,
-            ytId: extractYtId(r.link_video || r.miniatura),
-            note: r.biomecanica || r.metodo_carga || "Programación sincronizada desde Base_AppSheet."
-          };
-        });
+        user.semanaLabel = matched[0].semana || (matched[0].semana_numero ? `Semana ${matched[0].semana_numero}` : "");
+        user.slots = matched.map((r, i) => ({
+          _row: r._row || 0,
+          slot: r.bloque || r.sesion_abc || `Bloque ${i + 1}`,
+          vector: r.musculo_enfoque || "Base_AppSheet",
+          name: r.ejercicio || `Ejercicio ${i + 1}`,
+          sets: Number(r.series) || 3,
+          reps: r.reps_programadas || "10 reps",
+          rest: Number(String(r.pausa || "90").replace(/\D+/g, "")) || 90,
+          kg: Number(r.peso_kg) || 0,
+          rirNum: 2,
+          videoUrl: String(r.link_video || r.video || "").trim(),
+          ytId: extractYtId(r.link_video || r.video || r.miniatura),
+          note: r.biomecanica || r.metodo_carga || "Programación desde Base_AppSheet."
+        }));
       }
 
-      async function syncFromExec(emailOverride = "", force = true) {
+      async function syncFromExec(emailOverride = "") {
         const execUrl = (document.getElementById("m-exec-url")?.value || state.execUrl || DEFAULT_EXEC).trim();
         state.execUrl = execUrl;
         const user = getUser();
         const targetEmail = String(emailOverride || user.email || "").trim().toLowerCase();
-        const statusEl = document.getElementById("m-sync-status");
-
         const sep = execUrl.includes("?") ? "&" : "?";
-        const emailsUrl = `${execUrl}${sep}action=EMAILS&_t=${Date.now()}`;
-        const readUrl = `${execUrl}${sep}action=READ&correo=${encodeURIComponent(targetEmail)}&_t=${Date.now()}`;
 
         const [emailsRes, readRes] = await Promise.all([
-          fetch(emailsUrl, { cache: "no-store", redirect: "follow" }),
-          fetch(readUrl, { cache: "no-store", redirect: "follow" })
+          fetch(`${execUrl}${sep}action=EMAILS&_t=${Date.now()}`, { cache: "no-store", redirect: "follow" }),
+          fetch(`${execUrl}${sep}action=READ&correo=${encodeURIComponent(targetEmail)}&_t=${Date.now()}`, { cache: "no-store", redirect: "follow" })
         ]);
         const emailsData = await emailsRes.json();
         const readData = await readRes.json();
 
-        const emails = Array.isArray(readData?.emails) && readData.emails.length
-          ? readData.emails
-          : (Array.isArray(emailsData?.emails) ? emailsData.emails : []);
-
+        const emails = Array.isArray(readData?.emails) && readData.emails.length ? readData.emails : (emailsData?.emails || []);
         if (emails.length) {
           state.sheetEmails = [...new Set(emails.map((e) => String(e).trim().toLowerCase()).filter(Boolean))];
           state.sheetEmails.forEach((em) => ensureUserByEmail(em));
         }
 
         const rows = Array.isArray(readData?.rows) ? readData.rows : [];
-        if (targetEmail) {
-          const k = ensureUserByEmail(targetEmail, rows[0]?.nombre_paciente || "");
-          if (k) state.activeUserKey = k;
-        }
+        const key = ensureUserByEmail(targetEmail, readData?.profile?.nombre || rows[0]?.nombre_paciente || "");
+        if (key) state.activeUserKey = key;
         const activeUser = getUser();
         activeUser.sheetRows = rows;
-        if (rows.length) {
-          mapSheetRowsToSlots(rows, activeUser, activeUser.selectedDate);
-        } else if (force) {
-          activeUser.noDataForDate = true;
-        }
 
+        if (readData?.profile) {
+          const pr = readData.profile;
+          activeUser.nombre = pr.nombre || rows[0]?.nombre_paciente || activeUser.nombre;
+          activeUser.tallaCm = pr.talla_cm || 0;
+          activeUser.entorno = pr.entorno || "Sin definir";
+          if (pr.readiness) activeUser.readiness = Object.assign(activeUser.readiness, pr.readiness);
+          if (pr.peso_kg || pr.cintura_cm) {
+            activeUser.weeklyWeights = (pr.history && pr.history.length)
+              ? pr.history.map((h, i) => ({ label: `V${i + 1}`, peso: h.peso || pr.peso_kg, cintura: h.cintura || pr.cintura_cm }))
+              : [{ label: "Actual", peso: pr.peso_kg || 0, cintura: pr.cintura_cm || 0 }];
+          }
+        }
+        if (Array.isArray(readData?.mindset) && readData.mindset.length) state.remoteMindset = readData.mindset;
+
+        mapSheetRowsToSlots(rows, activeUser, activeUser.selectedDate);
         saveState();
-        if (statusEl) {
-          statusEl.textContent = `Sincronizado: ${state.sheetEmails.length} correos · ${rows.length} filas de ${activeUser.email}`;
-        }
+        const st = document.getElementById("m-sync-status");
+        if (st) st.textContent = `Sincronizado: ${state.sheetEmails.length} correos · ${rows.length} filas (${activeUser.nombre})`;
         return { emails: state.sheetEmails, rows };
-      }
-
-      function startTimer(sec) {
-        clearInterval(timerInterval);
-        timerRemaining = Math.max(1, Number(sec) || 60);
-        const bar = document.getElementById("rest-timer");
-        const disp = document.getElementById("timer-display");
-        bar.classList.remove("hidden");
-        const tick = () => {
-          const m = String(Math.floor(timerRemaining / 60)).padStart(2, "0");
-          const s = String(timerRemaining % 60).padStart(2, "0");
-          disp.textContent = `${m}:${s}`;
-          if (timerRemaining <= 0) {
-            clearInterval(timerInterval);
-            bar.classList.add("hidden");
-            toast("Descanso completado");
-            return;
-          }
-          timerRemaining -= 1;
-        };
-        tick();
-        timerInterval = setInterval(tick, 1000);
-      }
-
-      function smoothPath(points) {
-        if (points.length < 2) return "";
-        let d = `M ${points[0][0].toFixed(1)} ${points[0][1].toFixed(1)}`;
-        for (let i = 0; i < points.length - 1; i++) {
-          const [x0, y0] = points[i];
-          const [x1, y1] = points[i + 1];
-          const cx = (x0 + x1) / 2;
-          d += ` C ${cx.toFixed(1)} ${y0.toFixed(1)}, ${cx.toFixed(1)} ${y1.toFixed(1)}, ${x1.toFixed(1)} ${y1.toFixed(1)}`;
-        }
-        return d;
-      }
-
-      function bindTooltips(wrapId, tipId) {
-        const wrap = document.getElementById(wrapId);
-        const tip = document.getElementById(tipId);
-        wrap.querySelectorAll("[data-tip]").forEach((el) => {
-          const show = () => { tip.textContent = el.dataset.tip; };
-          el.addEventListener("mouseenter", show);
-          el.addEventListener("click", show);
-        });
-      }
-
-      function renderDualChart(history, weights) {
-        const w = 420, h = 185, padL = 42, padR = 42, padT = 20, padB = 32;
-        const n = history.length;
-        const maxTon = Math.max(1, ...history.map((x) => x.tonelaje));
-        const minTon = Math.min(...history.map((x) => x.tonelaje)) * 0.92;
-        const maxW = Math.max(...weights.map((x) => x.cintura)) + 1.5;
-        const minW = Math.min(...weights.map((x) => x.cintura)) - 1.5;
-
-        const tonPts = history.map((d, i) => {
-          const x = padL + (n === 1 ? (w - padL - padR) / 2 : i * ((w - padL - padR) / (n - 1)));
-          const y = padT + (1 - (d.tonelaje - minTon) / Math.max(1, maxTon - minTon)) * (h - padT - padB);
-          return [x, y];
-        });
-        const waistPts = weights.map((d, i) => {
-          const x = padL + (n === 1 ? (w - padL - padR) / 2 : i * ((w - padL - padR) / (n - 1)));
-          const y = padT + (1 - (d.cintura - minW) / Math.max(0.5, maxW - minW)) * (h - padT - padB);
-          return [x, y];
-        });
-
-        const area = `${smoothPath(tonPts)} L ${tonPts[tonPts.length - 1][0].toFixed(1)} ${h - padB} L ${tonPts[0][0].toFixed(1)} ${h - padB} Z`;
-        const delta = (((history[n - 1].tonelaje - history[0].tonelaje) / Math.max(1, history[0].tonelaje)) * 100).toFixed(1);
-
-        document.getElementById("chart-dual-wrap").innerHTML = `
-          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px;">
-            <div>
-              <div style="font-size:13.5px;font-weight:800;">Tonelaje vs Cintura</div>
-              <div style="font-size:11px;color:var(--text-sec);">Esmeralda: carga · Cian: perímetro</div>
-            </div>
-            <span class="delta-pill mono">${delta >= 0 ? "+" : ""}${delta}%</span>
-          </div>
-          <svg viewBox="0 0 ${w} ${h}" style="width:100%;height:auto;display:block;">
-            <defs>
-              <linearGradient id="gradEmerald" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0%" stop-color="#10b981" stop-opacity="0.34" />
-                <stop offset="100%" stop-color="#10b981" stop-opacity="0.01" />
-              </linearGradient>
-            </defs>
-            <line x1="${padL}" y1="${h - padB}" x2="${w - padR}" y2="${h - padB}" stroke="rgba(148,163,184,0.22)" stroke-dasharray="4 4" />
-            <path d="${area}" fill="url(#gradEmerald)" />
-            <path d="${smoothPath(tonPts)}" fill="none" stroke="#10b981" stroke-width="3" />
-            <path d="${smoothPath(waistPts)}" fill="none" stroke="#38bdf8" stroke-width="2.6" stroke-dasharray="6 4" />
-            ${tonPts.map((pt, i) => `<circle cx="${pt[0].toFixed(1)}" cy="${pt[1].toFixed(1)}" r="5" fill="#10b981" data-tip="${history[i].label}: ${history[i].tonelaje} kg · Cintura ${weights[i].cintura} cm" style="cursor:pointer;" />`).join("")}
-            ${history.map((d, i) => `<text x="${tonPts[i][0].toFixed(1)}" y="${h - 10}" fill="#94a3b8" font-size="11" text-anchor="middle">${d.label}</text>`).join("")}
-          </svg>
-          <div class="chart-tooltip mono" id="tip-dual">Último: ${history[n - 1].tonelaje} kg · ${weights[n - 1].cintura} cm</div>
-        `;
-        bindTooltips("chart-dual-wrap", "tip-dual");
-      }
-
-      function renderRadarPolygon(r) {
-        const cx = 210, cy = 102, rad = 64;
-        const axes = [
-          ["Sueño", r.sueno / 5],
-          ["Recuperación", (6 - r.fatiga) / 5],
-          ["Sin DOMS", (6 - r.doms) / 5],
-          ["Calma", (6 - r.estres) / 5]
-        ];
-        const coords = axes.map(([, val], i) => {
-          const ang = (-Math.PI / 2) + (i * Math.PI / 2);
-          return [cx + Math.cos(ang) * rad * val, cy + Math.sin(ang) * rad * val];
-        });
-        const poly = coords.map((p) => `${p[0].toFixed(1)},${p[1].toFixed(1)}`).join(" ");
-        const rings = [0.4, 0.7, 1].map((k) => {
-          const ringPts = [0, 1, 2, 3].map((i) => {
-            const ang = (-Math.PI / 2) + (i * Math.PI / 2);
-            return `${(cx + Math.cos(ang) * rad * k).toFixed(1)},${(cy + Math.sin(ang) * rad * k).toFixed(1)}`;
-          }).join(" ");
-          return `<polygon points="${ringPts}" fill="none" stroke="rgba(148,163,184,0.2)" stroke-dasharray="3 3" />`;
-        }).join("");
-        const labels = axes.map(([lbl, val], i) => {
-          const ang = (-Math.PI / 2) + (i * Math.PI / 2);
-          const lx = cx + Math.cos(ang) * (rad + 22);
-          const ly = cy + Math.sin(ang) * (rad + 14);
-          return `<text x="${lx.toFixed(1)}" y="${ly.toFixed(1)}" fill="#cbd5e1" font-size="10.5" text-anchor="middle">${lbl} ${Math.round(val * 100)}%</text>`;
-        }).join("");
-
-        document.getElementById("chart-radar-wrap").innerHTML = `
-          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
-            <div>
-              <div style="font-size:13.5px;font-weight:800;">Perfil de Readiness</div>
-              <div style="font-size:11px;color:var(--text-sec);">Balance neuro-muscular actual</div>
-            </div>
-            <span class="delta-pill mono">${calcReadiness(r).score}%</span>
-          </div>
-          <svg viewBox="0 0 420 198" style="width:100%;height:auto;display:block;">
-            ${rings}
-            <polygon points="${poly}" fill="rgba(56,189,248,0.24)" stroke="#38bdf8" stroke-width="2.5" />
-            ${labels}
-          </svg>
-          <div class="chart-tooltip mono">Regulación automática activa en Programa</div>
-        `;
-      }
-
-      function renderLineMetric(wrapId, tipId, title, color, items, unit) {
-        const w = 420, h = 175, padX = 40, padT = 18, padB = 30;
-        const n = items.length;
-        const maxV = Math.max(...items.map((x) => x.val));
-        const minV = Math.min(...items.map((x) => x.val));
-        const span = Math.max(0.4, maxV - minV);
-        const pts = items.map((d, i) => {
-          const x = padX + (n === 1 ? (w - padX * 2) / 2 : i * ((w - padX * 2) / (n - 1)));
-          const y = padT + (1 - (d.val - minV) / span) * (h - padT - padB);
-          return [x, y];
-        });
-        const delta = (items[n - 1].val - items[0].val).toFixed(1);
-        document.getElementById(wrapId).innerHTML = `
-          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
-            <div style="font-size:13.5px;font-weight:800;">${title}</div>
-            <span class="delta-pill mono" style="color:${color};border-color:${color}66;">${delta >= 0 ? "+" : ""}${delta} ${unit}</span>
-          </div>
-          <svg viewBox="0 0 ${w} ${h}" style="width:100%;height:auto;display:block;">
-            <line x1="${padX}" y1="${h - padB}" x2="${w - padX}" y2="${h - padB}" stroke="rgba(148,163,184,0.22)" />
-            <path d="${smoothPath(pts)}" fill="none" stroke="${color}" stroke-width="3" />
-            ${pts.map((p, i) => `<circle cx="${p[0].toFixed(1)}" cy="${p[1].toFixed(1)}" r="5" fill="${color}" data-tip="${items[i].label}: ${items[i].val} ${unit}" style="cursor:pointer;" /><text x="${p[0].toFixed(1)}" y="${h - 9}" fill="#94a3b8" font-size="11" text-anchor="middle">${items[i].label}</text>`).join("")}
-          </svg>
-          <div class="chart-tooltip mono" id="${tipId}">Actual: ${items[n - 1].val} ${unit}</div>
-        `;
-        bindTooltips(wrapId, tipId);
-      }
-
-      function buildSocialCardDataUrl(kind) {
-        const u = getUser();
-        const weekNum = resolveActiveWeekNum(u, u.selectedDate);
-        const wLast = u.weeklyWeights[u.weeklyWeights.length - 1];
-        const hLast = u.historyLoad[u.historyLoad.length - 1];
-        const canvas = document.createElement("canvas");
-        canvas.width = 1080;
-        canvas.height = 1350;
-        const ctx = canvas.getContext("2d");
-
-        const grad = ctx.createLinearGradient(0, 0, 1080, 1350);
-        grad.addColorStop(0, "#05080f");
-        grad.addColorStop(0.55, "#0d1b2e");
-        grad.addColorStop(1, "#06251f");
-        ctx.fillStyle = grad;
-        ctx.fillRect(0, 0, 1080, 1350);
-
-        ctx.strokeStyle = "rgba(16,185,129,0.5)";
-        ctx.lineWidth = 4;
-        ctx.strokeRect(44, 44, 992, 1262);
-
-        ctx.fillStyle = "#10b981";
-        ctx.font = "700 32px Inter, system-ui, sans-serif";
-        ctx.fillText("ALTUS LAB · RECOMPOSICIÓN CORPORAL", 92, 132);
-
-        ctx.fillStyle = "#94a3b8";
-        ctx.font = "600 28px monospace";
-        ctx.fillText(`${u.nombre} · Semana ${weekNum}`, 92, 184);
-
-        if (kind === "mindset") {
-          const card = MINDSET_CARDS[state.mindsetIndex % MINDSET_CARDS.length];
-          ctx.fillStyle = "#f8fafc";
-          ctx.font = "800 54px Inter, system-ui, sans-serif";
-          wrapCanvasText(ctx, `“${card.quote}”`, 92, 460, 896, 74);
-          ctx.fillStyle = "#cbd5e1";
-          ctx.font = "400 32px Inter, system-ui, sans-serif";
-          wrapCanvasText(ctx, card.body, 92, 760, 896, 48);
-        } else if (kind === "meal") {
-          const strat = NUTRITION_STRATEGIES[state.nutritionGoal] || NUTRITION_STRATEGIES.recomposicion;
-          ctx.fillStyle = "#f8fafc";
-          ctx.font = "800 52px Inter, system-ui, sans-serif";
-          ctx.fillText("Estrategia Nutricional del Día", 92, 360);
-          ctx.fillStyle = "#38bdf8";
-          ctx.font = "700 32px monospace";
-          wrapCanvasText(ctx, strat.window, 92, 435, 896, 46);
-        } else {
-          ctx.fillStyle = "#f8fafc";
-          ctx.font = "800 54px Inter, system-ui, sans-serif";
-          ctx.fillText("Progreso en Carga y Cintura", 92, 360);
-          ctx.fillStyle = "#10b981";
-          ctx.font = "800 84px monospace";
-          ctx.fillText(`${hLast.tonelaje} kg`, 92, 520);
-          ctx.fillStyle = "#38bdf8";
-          ctx.font = "800 84px monospace";
-          ctx.fillText(`${wLast.cintura} cm`, 92, 740);
-        }
-
-        return canvas.toDataURL("image/png");
-      }
-
-      function wrapCanvasText(ctx, text, x, y, maxW, lineH) {
-        const words = String(text).split(" ");
-        let line = "";
-        let curY = y;
-        for (const w of words) {
-          const test = line ? `${line} ${w}` : w;
-          if (ctx.measureText(test).width > maxW && line) {
-            ctx.fillText(line, x, curY);
-            line = w;
-            curY += lineH;
-          } else {
-            line = test;
-          }
-        }
-        if (line) ctx.fillText(line, x, curY);
-      }
-
-      async function shareCard(kind, fallbackText) {
-        const dataUrl = buildSocialCardDataUrl(kind);
-        try {
-          const blob = await (await fetch(dataUrl)).blob();
-          const file = new File([blob], `altus-${kind}.png`, { type: "image/png" });
-          if (navigator.canShare && navigator.canShare({ files: [file] })) {
-            await navigator.share({ title: "ALTUS LAB", text: fallbackText, files: [file] });
-            return;
-          }
-        } catch {}
-        const a = document.createElement("a");
-        a.href = dataUrl;
-        a.download = `altus-${kind}.png`;
-        a.click();
-        try { await navigator.clipboard?.writeText(fallbackText); } catch {}
-        toast("Tarjeta 1080×1350 descargada y texto copiado.");
       }
 
       function renderAll() {
         const u = getUser();
-        const weekNum = resolveActiveWeekNum(u, u.selectedDate);
-        document.getElementById("header-week-pill").textContent = `Semana ${weekNum}`;
+        document.getElementById("header-week-pill").textContent = u.semanaLabel || "Base_AppSheet";
         document.getElementById("login-device-id").textContent = state.deviceId;
-
         if (!state.loggedIn) {
           document.getElementById("login-view").classList.remove("hidden");
           document.getElementById("app-view").classList.add("hidden");
           document.getElementById("bottom-nav").classList.add("hidden");
           return;
         }
-
         document.getElementById("login-view").classList.add("hidden");
         document.getElementById("app-view").classList.remove("hidden");
         document.getElementById("bottom-nav").classList.remove("hidden");
 
         const read = calcReadiness(u.readiness);
-        const wLast = u.weeklyWeights[u.weeklyWeights.length - 1];
+        const wLast = u.weeklyWeights[u.weeklyWeights.length - 1] || { peso: 0, cintura: 0 };
 
         document.getElementById("athlete-strip").innerHTML = `
           <div>
             <h1 style="font-size:20px;font-weight:900;">${u.nombre}</h1>
             <div class="discrete-metrics tabular">
-              <span>${wLast.peso} kg</span>
-              <span>${u.tallaCm} cm</span>
-              <span>Cintura ${wLast.cintura} cm</span>
+              <span>${wLast.peso || "—"} kg</span>
+              <span>${u.tallaCm || "—"} cm</span>
+              <span>Cintura ${wLast.cintura || "—"} cm</span>
               <span>${u.entorno}</span>
             </div>
           </div>
           <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
             <span class="badge ${read.badge}">${read.score}% · ${read.label}</span>
-            <input id="session-date" type="date" class="input mono" style="width:165px;" value="${u.selectedDate || "2026-12-23"}" />
+            <input id="session-date" type="date" class="input mono" style="width:165px;" value="${u.selectedDate || "2026-12-22"}" />
           </div>
         `;
         document.getElementById("session-date").onchange = (e) => {
           if (!e.target.value) return;
           u.selectedDate = e.target.value;
-          if (Array.isArray(u.sheetRows) && u.sheetRows.length) {
-            mapSheetRowsToSlots(u.sheetRows, u, u.selectedDate);
-          }
-          saveState();
-          renderAll();
+          mapSheetRowsToSlots(u.sheetRows || [], u, u.selectedDate);
+          saveState(); renderAll();
         };
 
         const r = u.readiness;
         document.getElementById("radar-card").innerHTML = `
           <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
-            <div>
-              <h2 style="font-size:15.5px;font-weight:800;">Radar de Fatiga</h2>
-              <p style="font-size:12px;color:var(--text-sec);">
-                ${read.tier === "opt" ? "Condición óptima: carga y series intactas." : read.tier === "mod" ? "Fatiga moderada: -1 serie y +1 RIR en principales." : "Fatiga alta: -1 serie y -10% carga sugerida."}
-              </p>
-            </div>
+            <div><h2 style="font-size:15.5px;font-weight:800;">Radar de Fatiga</h2></div>
             <span class="badge ${read.badge}">${read.label}</span>
           </div>
           <div class="grid-2">
@@ -1316,122 +670,63 @@
           sl.oninput = (e) => { u.readiness[e.target.dataset.radar] = Number(e.target.value); saveState(); renderAll(); };
         });
 
-        const emptyBanner = u.noDataForDate
-          ? `<div class="card" style="border-color:var(--border-amber);color:#fcd34d;font-size:12.5px;">Sin filas exactas en Base_AppSheet para ${u.email} en ${u.selectedDate} (Semana ${weekNum}). Mostrando última sesión cargada.</div>`
-          : "";
-
-        document.getElementById("session-list").innerHTML = emptyBanner + u.slots.map((ex, idx) => {
-          const isMain = String(ex.slot).startsWith("Principal");
-          const adjSets = isMain ? Math.max(1, ex.sets + read.setsDelta) : ex.sets;
-          const adjRir = isMain ? Math.min(5, ex.rirNum + read.rirShift) : ex.rirNum;
-          const adjKg = Number((ex.kg * read.loadFactor).toFixed(1));
-          const rpeEst = Math.max(5, Math.min(10, 10 - adjRir));
-          return `
-            <article class="ex-card">
-              <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
-                <span class="badge badge-cyan">${ex.slot} · ${ex.vector}</span>
-                <a href="https://www.youtube.com/watch?v=${ex.ytId}" target="_blank" rel="noopener noreferrer" style="font-size:12px;color:var(--cyan);text-decoration:none;font-weight:700;">Abrir en YouTube ↗</a>
-              </div>
-              <h3 style="font-size:16px;font-weight:800;">${idx + 1}. ${ex.name}</h3>
-              <div class="thumb-box" data-yt="${ex.ytId}">
-                <img src="https://i.ytimg.com/vi/${ex.ytId}/hqdefault.jpg" alt="${ex.name}" />
-                <div class="play-overlay">
-                  <div class="play-circle">▶</div>
-                  <span style="font-size:12px;font-weight:700;">Reproducir demostración</span>
+        const listEl = document.getElementById("session-list");
+        if (!u.slots.length) {
+          listEl.innerHTML = `<div class="card" style="color:#fcd34d;font-size:13px;">Sin filas en Base_AppSheet para ${u.email}. Pulsa Sincronizar Toda la Hoja en el Panel Maestro.</div>`;
+        } else {
+          listEl.innerHTML = u.slots.map((ex, idx) => {
+            const ytLink = ex.videoUrl || (ex.ytId ? `https://www.youtube.com/watch?v=${ex.ytId}` : "https://www.youtube.com");
+            const thumb = ex.ytId ? `https://i.ytimg.com/vi/${ex.ytId}/hqdefault.jpg` : "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=900&q=75";
+            return `
+              <article class="ex-card">
+                <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+                  <span class="badge badge-cyan">${ex.slot} · ${ex.vector}</span>
+                  <a href="${ytLink}" target="_blank" rel="noopener noreferrer" style="font-size:12px;color:var(--cyan);text-decoration:none;font-weight:700;">Abrir video ↗</a>
                 </div>
-              </div>
-              <div class="ex-metrics">
-                <div class="metric-cell"><span class="metric-val tabular">${adjSets}</span><span class="metric-lbl">Series</span></div>
-                <div class="metric-cell"><span class="metric-val tabular">${ex.reps}</span><span class="metric-lbl">Reps / Tiempo</span></div>
-                <div class="metric-cell"><span class="metric-val tabular" style="color:var(--cyan);">RIR ${adjRir} · RPE ${rpeEst}</span><span class="metric-lbl">Esfuerzo</span></div>
-                <div class="metric-cell"><span class="metric-val tabular" style="color:var(--amber);">${ex.rest}s</span><span class="metric-lbl">Descanso</span></div>
-              </div>
-              <p style="font-size:12.5px;color:#cbd5e1;border-left:3px solid var(--cyan);padding-left:10px;">${ex.note}</p>
-              <div class="grid-3">
-                <div>
-                  <label class="label" for="kg-${idx}">Peso kg</label>
-                  <input id="kg-${idx}" type="number" step="0.5" class="input tabular" value="${adjKg}" />
+                <h3 style="font-size:16px;font-weight:800;">${idx + 1}. ${ex.name}</h3>
+                <div class="thumb-box" data-yt="${ex.ytId}" data-url="${ytLink}">
+                  <img src="${thumb}" alt="${ex.name}" />
+                  <div class="play-overlay"><div class="play-circle">▶</div><span style="font-size:12px;font-weight:700;">Reproducir demostración</span></div>
                 </div>
-                <div>
-                  <label class="label" for="reps-${idx}">Reps</label>
-                  <input id="reps-${idx}" type="number" class="input tabular" value="10" />
+                <div class="ex-metrics">
+                  <div class="metric-cell"><span class="metric-val tabular">${ex.sets}</span><span class="metric-lbl">Series</span></div>
+                  <div class="metric-cell"><span class="metric-val tabular">${ex.reps}</span><span class="metric-lbl">Reps</span></div>
+                  <div class="metric-cell"><span class="metric-val tabular" style="color:var(--cyan);">RIR ${ex.rirNum}</span><span class="metric-lbl">Esfuerzo</span></div>
+                  <div class="metric-cell"><span class="metric-val tabular" style="color:var(--amber);">${ex.rest}s</span><span class="metric-lbl">Descanso</span></div>
                 </div>
-                <div>
-                  <label class="label" for="rir-${idx}">RIR</label>
-                  <input id="rir-${idx}" type="text" class="input mono" value="RIR ${adjRir} · RPE ${rpeEst}" />
-                </div>
-              </div>
-              <button type="button" class="btn btn-primary btn-sm" data-save-set="${idx}">+ Guardar serie</button>
-            </article>
-          `;
-        }).join("");
+                <p style="font-size:12.5px;color:#cbd5e1;border-left:3px solid var(--cyan);padding-left:10px;">${ex.note}</p>
+              </article>
+            `;
+          }).join("");
 
-        document.querySelectorAll(".thumb-box").forEach((box) => {
-          box.onclick = () => {
-            const yt = box.dataset.yt;
-            box.innerHTML = `<iframe style="width:100%;height:100%;border:0;" src="https://www.youtube-nocookie.com/embed/${yt}?autoplay=1&rel=0" allow="autoplay; encrypted-media" allowfullscreen></iframe>`;
-          };
-        });
+          listEl.querySelectorAll(".thumb-box").forEach((box) => {
+            box.onclick = () => {
+              const yt = box.dataset.yt;
+              if (yt) box.innerHTML = `<iframe style="width:100%;height:100%;border:0;" src="https://www.youtube-nocookie.com/embed/${yt}?autoplay=1&rel=0" allow="autoplay; encrypted-media" allowfullscreen></iframe>`;
+              else window.open(box.dataset.url, "_blank", "noopener,noreferrer");
+            };
+          });
+        }
 
-        document.querySelectorAll("[data-save-set]").forEach((btn) => {
-          btn.onclick = () => {
-            const idx = Number(btn.dataset.saveSet);
-            const ex = u.slots[idx];
-            const kg = Number(document.getElementById(`kg-${idx}`).value) || 0;
-            const reps = Number(document.getElementById(`reps-${idx}`).value) || 0;
-            const last = u.historyLoad[u.historyLoad.length - 1];
-            if (last) {
-              const ton = kg * reps;
-              last.tonelaje += ton;
-              last.hipertrofico += Math.round(ton * (String(ex.slot).startsWith("Principal") ? 1 : 0.5));
-              last.densidad = Math.round(last.tonelaje / (last.min || 60));
-            }
-            if (ex.rest > 0) startTimer(ex.rest);
-            saveState();
-            renderControlCharts();
-            toast(`Serie guardada (${kg} kg × ${reps})`);
-          };
-        });
-
-        renderControlCharts();
         renderMindset();
         renderMeals();
-
-        ["programa", "control", "mindset", "nutricion"].forEach((t) => {
-          document.getElementById("tab-" + t).classList.toggle("hidden", state.activeTab !== t);
-        });
-        document.querySelectorAll(".nav-btn").forEach((b) => {
-          b.classList.toggle("active", b.dataset.tab === state.activeTab);
-        });
-      }
-
-      function renderControlCharts() {
-        const u = getUser();
-        renderDualChart(u.historyLoad, u.weeklyWeights);
-        renderRadarPolygon(u.readiness);
-        renderLineMetric("chart-density-wrap", "tip-density", "Densidad de Sesión", "#f59e0b", u.historyLoad.map((x) => ({ label: x.label, val: x.densidad })), "kg/min");
-        renderLineMetric("chart-weight-wrap", "tip-weight", "Peso Corporal", "#a78bfa", u.weeklyWeights.map((x) => ({ label: x.label, val: x.peso })), "kg");
+        ["programa", "control", "mindset", "nutricion"].forEach((t) => document.getElementById("tab-" + t).classList.toggle("hidden", state.activeTab !== t));
+        document.querySelectorAll(".nav-btn").forEach((b) => b.classList.toggle("active", b.dataset.tab === state.activeTab));
       }
 
       function renderMindset() {
         const u = getUser();
-        const day = Math.floor((Date.now() - new Date(new Date().getFullYear(), 0, 0)) / 86400000);
-        const card = MINDSET_CARDS[(day + state.mindsetIndex) % MINDSET_CARDS.length];
-        document.getElementById("mindset-hero").style.backgroundImage = `url("${card.photo}")`;
-        document.getElementById("mindset-pillar").textContent = card.pillar;
-        document.getElementById("mindset-day-label").textContent = `Día ${day}`;
-        document.getElementById("mindset-quote").textContent = `“${card.quote}”`;
-        document.getElementById("mindset-body").textContent = card.body;
-
+        const remote = Array.isArray(state.remoteMindset) && state.remoteMindset.length ? state.remoteMindset : null;
+        const item = remote ? remote[state.mindsetIndex % remote.length] : MINDSET_CARDS[state.mindsetIndex % MINDSET_CARDS.length];
+        document.getElementById("mindset-hero").style.backgroundImage = `url("${item.photo || MINDSET_CARDS[0].photo}")`;
+        document.getElementById("mindset-pillar").textContent = item.categoria_objetivo || item.pillar || "Mindset";
+        document.getElementById("mindset-quote").textContent = `“${item.frase_pnl || item.quote}”`;
+        document.getElementById("mindset-body").textContent = item.explicacion_mental || item.body || "";
         document.getElementById("habits-list").innerHTML = u.habits.map((hb, i) => `
           <label style="display:flex;align-items:center;gap:10px;padding:11px;border-radius:12px;background:var(--bg-input);border:1px solid var(--border);cursor:pointer;">
-            <input type="checkbox" ${hb.done ? "checked" : ""} data-habit="${i}" />
-            <span style="font-size:13px;">${hb.text}</span>
+            <input type="checkbox" ${hb.done ? "checked" : ""} data-habit="${i}" /><span style="font-size:13px;">${hb.text}</span>
           </label>
         `).join("");
-        document.querySelectorAll("[data-habit]").forEach((cb) => {
-          cb.onchange = (e) => { u.habits[Number(e.target.dataset.habit)].done = e.target.checked; saveState(); };
-        });
       }
 
       function renderMeals() {
@@ -1440,56 +735,18 @@
         const strat = NUTRITION_STRATEGIES[goalSel.value] || NUTRITION_STRATEGIES.recomposicion;
         document.getElementById("nutrition-window-label").textContent = strat.window;
         document.getElementById("hydration-protocol-text").textContent = strat.hydration;
-
-        const day = Math.floor((Date.now() - new Date(new Date().getFullYear(), 0, 0)) / 86400000);
         const meals = [
-          { title: "Pre-Entreno", macros: "26g P · 30g C · 2g G", dish: "Tazón de avena cocida con clara/whey, canela y frutos rojos.", strategy: "Carbohidrato de fácil vaciado + leucina para sostener el RIR.", swap: "Intercambio: 2 huevos + 1 tortilla de maíz + fruta." },
-          { title: "Comida Principal", macros: "48g P · 52g C · 12g G", dish: "180g pechuga o corte magro + 180g arroz cocido + ensalada verde.", strategy: "Umbral proteico completo para síntesis muscular y saciedad.", swap: "Intercambio: atún sellado con papa cambray y vegetales." },
-          { title: "Cena", macros: "42g P · 18g C · 9g G", dish: "160g pescado blanco o res magra + calabacitas y espárragos.", strategy: "Fibra y proteína estable para recuperación nocturna.", swap: "Intercambio: pollo desmenuzado en caldo ligero con verduras." }
+          { title: "Pre-Entreno", macros: "26g P · 30g C · 2g G", dish: "Avena con proteína y frutos rojos." },
+          { title: "Comida Principal", macros: "48g P · 52g C · 12g G", dish: "Proteína magra + arroz + ensalada." },
+          { title: "Cena", macros: "42g P · 18g C · 9g G", dish: "Pescado blanco o res magra + vegetales." }
         ];
-
-        document.getElementById("meals-grid").innerHTML = meals.map((m, i) => {
-          const item = meals[(i + day) % meals.length];
-          const photo = (i === 0 && state.uploadedMealPhoto) ? state.uploadedMealPhoto : MEAL_PHOTOS[(day + i) % MEAL_PHOTOS.length];
-          return `
-            <article class="meal-card">
-              <img class="meal-img" src="${photo}" alt="${m.title}" />
-              <div class="meal-body">
-                <div style="font-weight:800;font-size:15px;">${m.title}</div>
-                <div class="mono" style="font-size:12px;color:var(--emerald);font-weight:700;">${item.macros}</div>
-                <div style="font-size:12.5px;color:#f8fafc;font-weight:600;">${item.dish}</div>
-                <div class="strategy-box">${item.strategy}</div>
-                <div class="swap-box">${item.swap}</div>
-              </div>
-            </article>
-          `;
-        }).join("");
+        document.getElementById("meals-grid").innerHTML = meals.map((m, i) => `
+          <article class="meal-card">
+            <img class="meal-img" src="${(i === 0 && state.uploadedMealPhoto) ? state.uploadedMealPhoto : MEAL_PHOTOS[i % MEAL_PHOTOS.length]}" alt="${m.title}" />
+            <div class="meal-body"><div style="font-weight:800;">${m.title}</div><div class="mono" style="font-size:12px;color:var(--emerald);">${m.macros}</div><div style="font-size:12.5px;">${m.dish}</div></div>
+          </article>
+        `).join("");
       }
-
-      document.getElementById("nutrition-goal-select").onchange = (e) => { state.nutritionGoal = e.target.value; saveState(); renderMeals(); };
-      document.getElementById("btn-start-hydration").onclick = () => {
-        clearInterval(hydrationInterval);
-        hydrationRemaining = 1200;
-        const disp = document.getElementById("hydration-countdown");
-        toast("Cuenta regresiva de hidratación (20 min) iniciada.");
-        const tick = () => {
-          const m = String(Math.floor(hydrationRemaining / 60)).padStart(2, "0");
-          const s = String(hydrationRemaining % 60).padStart(2, "0");
-          disp.textContent = `${m}:${s}`;
-          if (hydrationRemaining <= 0) { clearInterval(hydrationInterval); toast("Ventana completada."); return; }
-          hydrationRemaining -= 1;
-        };
-        tick();
-        hydrationInterval = setInterval(tick, 1000);
-      };
-      document.getElementById("btn-copy-grocery").onclick = async () => {
-        try { await navigator.clipboard?.writeText("Lista ALTUS LAB:\n• Avena y proteína\n• Pechuga/arroz\n• Pescado y vegetales"); } catch {}
-        toast("Lista de compras copiada.");
-      };
-      document.getElementById("btn-install-app").onclick = async () => {
-        if (deferredPrompt) { deferredPrompt.prompt(); await deferredPrompt.userChoice; deferredPrompt = null; }
-        else toast("Usa 'Agregar a pantalla principal' en tu navegador.");
-      };
 
       document.getElementById("btn-login").onclick = async () => {
         const email = document.getElementById("login-email").value.trim().toLowerCase();
@@ -1499,51 +756,20 @@
         if (!key && isMaster && email) key = ensureUserByEmail(email);
         if (!key) return toast("Correo no registrado.");
         const u = state.users[key];
-        if (!isMaster && u.status === "suspendido") return toast("Acceso suspendido.");
         if (!isMaster && u.code.toUpperCase() !== code) return toast("Código incorrecto.");
         if (!isMaster && u.boundDevice && u.boundDevice !== state.deviceId) return toast("Código vinculado a otro dispositivo.");
         if (!isMaster) u.boundDevice = state.deviceId;
-        state.activeUserKey = key;
-        state.loggedIn = true;
-        saveState();
-        renderAll();
-        try { await syncFromExec(email, false); renderAll(); } catch {}
+        state.activeUserKey = key; state.loggedIn = true; saveState(); renderAll();
+        try { await syncFromExec(email); renderAll(); } catch {}
       };
 
-      document.querySelectorAll(".nav-btn").forEach((btn) => {
-        btn.onclick = () => { state.activeTab = btn.dataset.tab; saveState(); renderAll(); };
-      });
-
-      document.getElementById("btn-save-body").onclick = () => {
-        const u = getUser();
-        const p = Number(document.getElementById("weight-input").value);
-        const c = Number(document.getElementById("waist-input").value);
-        if (!p && !c) return toast("Ingresa peso o cintura.");
-        const last = u.weeklyWeights[u.weeklyWeights.length - 1];
-        u.weeklyWeights.push({ label: `S${u.weeklyWeights.length + 17}`, peso: p || last.peso, cintura: c || last.cintura });
-        saveState(); renderAll(); toast("Registro guardado.");
-      };
-      document.getElementById("btn-share-progress").onclick = () => {
-        const u = getUser();
-        const w = u.weeklyWeights[u.weeklyWeights.length - 1];
-        shareCard("progreso", `ALTUS LAB · Semana ${resolveActiveWeekNum(u, u.selectedDate)} · Peso ${w.peso} kg · Cintura ${w.cintura} cm`);
-      };
-      document.getElementById("btn-next-mindset").onclick = () => { state.mindsetIndex += 1; saveState(); renderMindset(); };
-      document.getElementById("btn-share-mindset").onclick = () => shareCard("mindset", `${document.getElementById("mindset-quote").textContent} — ALTUS LAB`);
-      document.getElementById("meal-photo-upload").onchange = (e) => {
-        const file = e.target.files && e.target.files[0];
-        if (!file) return;
-        const reader = new FileReader();
-        reader.onload = () => { state.uploadedMealPhoto = String(reader.result || ""); saveState(); renderMeals(); toast("Foto de plato cargada."); };
-        reader.readAsDataURL(file);
-      };
-      document.getElementById("btn-share-meal").onclick = () => shareCard("meal", "ALTUS LAB · Estrategia nutricional diaria.");
-      document.getElementById("timer-stop").onclick = () => { clearInterval(timerInterval); document.getElementById("rest-timer").classList.add("hidden"); };
+      document.querySelectorAll(".nav-btn").forEach((btn) => { btn.onclick = () => { state.activeTab = btn.dataset.tab; saveState(); renderAll(); }; });
+      document.getElementById("btn-next-mindset").onclick = () => { state.mindsetIndex += 1; renderMindset(); };
+      document.getElementById("nutrition-goal-select").onchange = (e) => { state.nutritionGoal = e.target.value; saveState(); renderMeals(); };
 
       let taps = 0, tapTimer = null;
       document.getElementById("brand-tap-zone").onclick = () => {
-        taps += 1; clearTimeout(tapTimer);
-        tapTimer = setTimeout(() => { taps = 0; }, 2000);
+        taps += 1; clearTimeout(tapTimer); tapTimer = setTimeout(() => { taps = 0; }, 2000);
         if (taps >= 5) { taps = 0; document.getElementById("pin-input").value = ""; document.getElementById("pin-modal").classList.remove("hidden"); }
       };
       document.getElementById("pin-close").onclick = () => document.getElementById("pin-modal").classList.add("hidden");
@@ -1553,7 +779,7 @@
         document.getElementById("pin-modal").classList.add("hidden");
         syncMasterModal();
         document.getElementById("master-modal").classList.remove("hidden");
-        try { await syncFromExec(getUser().email, false); syncMasterModal(); renderAll(); } catch {}
+        try { await syncFromExec(getUser().email); syncMasterModal(); renderAll(); } catch {}
       };
       document.getElementById("master-close").onclick = () => document.getElementById("master-modal").classList.add("hidden");
 
@@ -1562,10 +788,9 @@
         const allEmails = [...new Set([...(state.sheetEmails || []), ...Object.values(state.users).map((x) => x.email.toLowerCase())])];
         const sel = document.getElementById("m-user-select");
         sel.innerHTML = allEmails.map((em) => {
-          const key = ensureUserByEmail(em);
-          const usr = state.users[key];
-          const selected = usr.email.toLowerCase() === u.email.toLowerCase() ? "selected" : "";
-          return `<option value="${key}" ${selected}>${usr.nombre} (${usr.email})</option>`;
+          const k = ensureUserByEmail(em);
+          const usr = state.users[k];
+          return `<option value="${k}" ${usr.email.toLowerCase() === u.email.toLowerCase() ? "selected" : ""}>${usr.nombre} (${usr.email})</option>`;
         }).join("");
         document.getElementById("m-email-input").value = u.email;
         document.getElementById("m-code-input").value = u.code;
@@ -1575,155 +800,89 @@
         document.getElementById("gh-repo").value = state.ghRepo || "ALTUS-LAB110/ALTUS-RC";
 
         const wSel = document.getElementById("m-week-select");
-        const curWeek = resolveActiveWeekNum(u, u.selectedDate);
-        wSel.innerHTML = Array.from({ length: 30 }, (_, i) => i + 1).map((w) => `<option value="${w}" ${w === curWeek ? "selected" : ""}>Semana ${w}</option>`).join("");
-
+        wSel.innerHTML = Array.from({ length: 30 }, (_, i) => `<option value="${i + 1}">Semana ${i + 1}</option>`).join("");
         const vSel = document.getElementById("m-vector-select");
         vSel.innerHTML = Object.keys(VECTORS).map((v) => `<option value="${v}">${v}</option>`).join("");
         const fillEx = () => {
           const list = VECTORS[vSel.value] || [];
           document.getElementById("m-exercise-select").innerHTML = list.map((x, i) => `<option value="${i}">${x.name}</option>`).join("");
         };
-        vSel.onchange = fillEx;
-        fillEx();
-
-        const refreshReplace = () => {
-          const slot = document.getElementById("m-slot-select").value;
-          const matches = u.slots.filter((s) => s.slot === slot);
-          document.getElementById("m-replace-select").innerHTML =
-            `<option value="__NEW__">+ Agregar / sin sustituir</option>` +
-            matches.map((m, i) => `<option value="${i}">Sustituir: ${m.name}</option>`).join("");
-        };
-        document.getElementById("m-slot-select").onchange = refreshReplace;
-        refreshReplace();
+        vSel.onchange = fillEx; fillEx();
 
         const bSel = document.getElementById("gh-block-select");
-        state.repoFiles["config/acceso_usuarios.json"] = JSON.stringify(state.users, null, 2);
-        document.getElementById("gh-block-editor").value = state.repoFiles[bSel.value] || "";
-        bSel.onchange = () => { document.getElementById("gh-block-editor").value = state.repoFiles[bSel.value] || ""; };
+        const loadBlock = () => {
+          if (bSel.value === "index.html") {
+            document.getElementById("gh-block-editor").value = "<!DOCTYPE html>\n" + document.documentElement.outerHTML;
+          } else {
+            document.getElementById("gh-block-editor").value = state.repoFiles[bSel.value] || "";
+          }
+        };
+        bSel.onchange = loadBlock;
+        loadBlock();
       }
 
       document.getElementById("m-user-select").onchange = async (e) => {
-        state.activeUserKey = e.target.value;
-        saveState();
-        syncMasterModal();
-        renderAll();
-        try { await syncFromExec(getUser().email, false); syncMasterModal(); renderAll(); } catch {}
+        state.activeUserKey = e.target.value; saveState(); syncMasterModal(); renderAll();
+        try { await syncFromExec(getUser().email); syncMasterModal(); renderAll(); } catch {}
       };
-
       document.getElementById("m-load-email").onclick = async () => {
         const em = document.getElementById("m-email-input").value.trim().toLowerCase();
         if (!em) return toast("Ingresa un correo.");
-        const k = ensureUserByEmail(em);
-        state.activeUserKey = k;
-        saveState();
-        syncMasterModal();
-        renderAll();
-        try { await syncFromExec(em, false); syncMasterModal(); renderAll(); toast(`Cargado ${em}`); } catch { toast("Error al consultar /exec."); }
+        state.activeUserKey = ensureUserByEmail(em); saveState(); syncMasterModal(); renderAll();
+        try { await syncFromExec(em); syncMasterModal(); renderAll(); } catch {}
       };
-
-      document.getElementById("m-save-access").onclick = () => {
-        const u = getUser();
-        u.email = document.getElementById("m-email-input").value.trim().toLowerCase() || u.email;
-        u.code = document.getElementById("m-code-input").value.trim().toUpperCase() || u.code;
-        u.status = document.getElementById("m-status-select").value;
-        saveState(); toast("Acceso guardado.");
-      };
-      document.getElementById("m-release-device").onclick = () => { getUser().boundDevice = ""; saveState(); syncMasterModal(); toast("Dispositivo liberado."); };
-
-      document.getElementById("m-apply-slot").onclick = async () => {
-        const u = getUser();
-        const week = Number(document.getElementById("m-week-select").value) || 1;
-        const slot = document.getElementById("m-slot-select").value;
-        const replaceVal = document.getElementById("m-replace-select").value;
-        const vec = document.getElementById("m-vector-select").value;
-        const idx = Number(document.getElementById("m-exercise-select").value) || 0;
-        const base = (VECTORS[vec] || [])[idx] || VECTORS["Dominante de rodilla"][0];
-        const rirNum = Number(document.getElementById("m-rir-select").value) || 2;
-        const entry = { slot, vector: vec, rirNum, ...base };
-
-        const slotMatches = u.slots.filter((s) => s.slot === slot);
-        const replaced = replaceVal === "__NEW__" ? null : slotMatches[Number(replaceVal)];
-        const pos = u.slots.findIndex((s) => s.slot === slot);
-        if (pos >= 0 && replaceVal !== "__NEW__") {
-          entry._row = u.slots[pos]._row || 0;
-          u.slots[pos] = entry;
-        } else {
-          u.slots.push(entry);
-        }
-
-        const payload = {
-          action: "UPSERT_SLOT",
-          _row: replaced?._row || entry._row || 0,
-          correo: u.email,
-          semana: week,
-          fecha: u.selectedDate,
-          bloque: slot,
-          musculo_enfoque: vec,
-          ejercicio: entry.name,
-          series: entry.sets,
-          reps_programadas: entry.reps,
-          pausa: entry.rest,
-          link_video: `https://www.youtube.com/watch?v=${entry.ytId}`,
-          biomecanica: entry.note
-        };
-        document.getElementById("m-sheets-payload").textContent = JSON.stringify(payload, null, 2);
-        saveState();
-        renderAll();
-
-        if (state.execUrl) {
-          try {
-            await fetch(state.execUrl, {
-              method: "POST",
-              headers: { "Content-Type": "text/plain;charset=utf-8" },
-              body: JSON.stringify(payload)
-            });
-            toast(`${slot} actualizado en sesión y Base_AppSheet.`);
-          } catch {
-            toast(`${slot} actualizado en sesión (revisa POST /exec).`);
-          }
-        }
-      };
-
       document.getElementById("m-sync-sheets").onclick = async () => {
         try {
-          const out = await syncFromExec(document.getElementById("m-email-input").value.trim().toLowerCase() || getUser().email, true);
-          syncMasterModal();
-          renderAll();
+          const out = await syncFromExec(document.getElementById("m-email-input").value.trim().toLowerCase() || getUser().email);
+          syncMasterModal(); renderAll();
           toast(`Sincronizado: ${out.emails.length} correos · ${out.rows.length} filas.`);
-        } catch (err) {
-          const st = document.getElementById("m-sync-status");
-          if (st) st.textContent = `Error: ${err.message || "Revisa despliegue o CORS de /exec."}`;
-          toast("Revisa despliegue o CORS de /exec.");
-        }
+        } catch { toast("Revisa despliegue o CORS de /exec."); }
+      };
+
+      document.getElementById("gh-load-live-btn").onclick = async () => {
+        const repo = (document.getElementById("gh-repo").value || state.ghRepo || "").trim();
+        const path = document.getElementById("gh-block-select").value;
+        const token = document.getElementById("gh-token").value.trim();
+        if (!repo) return toast("Indica usuario/repositorio.");
+        try {
+          const headers = token ? { Authorization: `Bearer ${token}` } : {};
+          const res = await fetch(`https://api.github.com/repos/${repo}/contents/${path}?ref=main`, { headers });
+          if (!res.ok) return toast("No se pudo leer desde GitHub.");
+          const data = await res.json();
+          const bytes = Uint8Array.from(atob(String(data.content || "").replace(/\n/g, "")), (c) => c.charCodeAt(0));
+          const decoded = new TextDecoder().decode(bytes);
+          document.getElementById("gh-block-editor").value = decoded;
+          state.repoFiles[path] = decoded; saveState();
+          toast(`Cargado ${path} desde GitHub.`);
+        } catch { toast("Error de red al leer GitHub."); }
       };
 
       document.getElementById("gh-publish-btn").onclick = async () => {
-        const repo = document.getElementById("gh-repo").value.trim();
+        const repo = (document.getElementById("gh-repo").value || state.ghRepo || "").trim();
         const token = document.getElementById("gh-token").value.trim();
         const path = document.getElementById("gh-block-select").value;
         const text = document.getElementById("gh-block-editor").value;
-        state.repoFiles[path] = text;
-        state.ghRepo = repo;
-        saveState();
-        if (!repo || !token) return toast("Bloque guardado local.");
+        state.repoFiles[path] = text; state.ghRepo = repo; saveState();
+        if (!repo || !token) return toast("Guardado local (agrega GitHub Token para publicar).");
         try {
           const headers = { Authorization: `Bearer ${token}`, "Content-Type": "application/json" };
-          const metaRes = await fetch(`https://api.github.com/repos/${repo}/contents/${path}`, { headers });
+          const metaRes = await fetch(`https://api.github.com/repos/${repo}/contents/${path}?ref=main`, { headers });
           const meta = metaRes.ok ? await metaRes.json() : {};
+          const bytes = new TextEncoder().encode(text);
+          let bin = "";
+          for (let i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
           const putRes = await fetch(`https://api.github.com/repos/${repo}/contents/${path}`, {
             method: "PUT",
             headers,
             body: JSON.stringify({
-              message: `altus: update ${path}`,
-              content: btoa(unescape(encodeURIComponent(text))),
+              message: `altus: update ${path} from Master Panel`,
+              branch: "main",
+              content: btoa(bin),
               ...(meta.sha ? { sha: meta.sha } : {})
             })
           });
-          toast(putRes.ok ? "Publicado en GitHub." : "Error al publicar en GitHub.");
-        } catch {
-          toast("Fallo de red con GitHub API.");
-        }
+          toast(putRes.ok ? "Publicado en GitHub (main). Recargará en ~1 min." : "Error al publicar en GitHub.");
+        } catch { toast("Fallo de red con GitHub API."); }
       };
 
       renderAll();
