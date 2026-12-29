@@ -437,7 +437,6 @@
 </head>
 <body>
   <div class="container">
-    <!-- Banner superior con fotografía atlética, Instalar App y disparador de 5 toques -->
     <header class="hero-banner">
       <div class="tap-emblem" id="brand-tap-zone" title="ALTUS LAB">
         <div class="photo-badge" aria-hidden="true"></div>
@@ -449,7 +448,6 @@
       <button type="button" id="btn-install-app" class="btn btn-primary btn-sm">Instalar App</button>
     </header>
 
-    <!-- Acceso inicial limpio (prellenado con referencia para prueba; acepta ALTUS-MASTER) -->
     <section id="login-view" class="card stack">
       <span class="badge badge-cyan" style="align-self:flex-start;">Acceso Clínico · Dispositivo Único</span>
       <h1 style="font-size:22px;font-weight:900;">Portal del Atleta</h1>
@@ -473,16 +471,13 @@
       <div id="install-hint" style="font-size:12px;color:var(--text-sec);"></div>
     </section>
 
-    <!-- Aplicación Principal (4 módulos abiertos sin códigos por pestaña) -->
     <main id="app-view" class="stack hidden">
-      <!-- MÓDULO 1: PROGRAMA -->
       <section id="tab-programa" class="stack">
         <div id="athlete-strip" class="profile-strip"></div>
         <div id="radar-card" class="card stack"></div>
         <div id="session-list" class="stack"></div>
       </section>
 
-      <!-- MÓDULO 2: CONTROL -->
       <section id="tab-control" class="stack hidden">
         <div class="card stack">
           <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;">
@@ -507,7 +502,6 @@
         </div>
       </section>
 
-      <!-- MÓDULO 3: MINDSET (sin jerga PNL visible) -->
       <section id="tab-mindset" class="stack hidden">
         <div class="card stack">
           <div id="mindset-hero" class="mindset-hero">
@@ -528,7 +522,6 @@
         </div>
       </section>
 
-      <!-- MÓDULO 4: NUTRICIÓN -->
       <section id="tab-nutricion" class="stack hidden">
         <div class="card stack">
           <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;">
@@ -568,14 +561,12 @@
     </main>
   </div>
 
-  <!-- Cronómetro flotante de descanso -->
   <div id="rest-timer" class="timer-bar hidden">
     <span style="font-size:11px;color:var(--text-sec);text-transform:uppercase;font-weight:800;">Descanso</span>
     <span id="timer-display" class="mono" style="font-size:16px;font-weight:900;color:var(--cyan);">01:30</span>
     <button type="button" id="timer-stop" class="btn btn-danger btn-sm" style="border-radius:999px;">Detener</button>
   </div>
 
-  <!-- Modal PIN -->
   <div id="pin-modal" class="modal-backdrop hidden">
     <div class="modal-card stack" style="max-width:400px;">
       <div style="display:flex;justify-content:space-between;align-items:center;">
@@ -588,7 +579,6 @@
     </div>
   </div>
 
-  <!-- Panel Maestro Oculto -->
   <div id="master-modal" class="modal-backdrop hidden">
     <div class="modal-card stack">
       <div style="display:flex;justify-content:space-between;align-items:center;">
@@ -665,6 +655,7 @@
           <input id="m-exec-url" type="url" class="input mono" placeholder="https://script.google.com/macros/s/.../exec" />
           <button type="button" id="m-sync-sheets" class="btn">Sincronizar Base_AppSheet</button>
         </div>
+        <div id="m-sync-status" class="mono" style="font-size:11.5px;color:var(--cyan);"></div>
         <div class="grid-2">
           <input id="gh-repo" type="text" class="input mono" placeholder="usuario/repositorio" />
           <input id="gh-token" type="password" class="input mono" placeholder="GitHub Token (solo al publicar)" />
@@ -683,7 +674,6 @@
     </div>
   </div>
 
-  <!-- Navegación inferior (4 módulos abiertos) -->
   <nav id="bottom-nav" class="bottom-nav hidden">
     <button type="button" class="nav-btn active" data-tab="programa">Programa</button>
     <button type="button" class="nav-btn" data-tab="control">Control</button>
@@ -696,6 +686,7 @@
       const STORAGE_KEY = "altus_lab_complete_v1";
       const MASTER_PINS = ["2026", "ADMIN-2026"];
       const MASTER_CODE = "ALTUS-MASTER";
+      const DEFAULT_EXEC = "https://script.google.com/macros/s/AKfycbxw0eMOhjTeX-esbU7fMWwK81wiGejo_xHFGLph3T4yN--riNtXyDwvYfGyqckaRpXS/exec";
 
       const VECTORS = {
         "Dominante de rodilla": [
@@ -728,39 +719,15 @@
       };
 
       const NUTRITION_STRATEGIES = {
-        recomposicion: {
-          window: "Ventana 12:12 · Anclada a tu sesión (3–4 tomas)",
-          hydration: "350–500 ml de agua + pizca de sodio 20 min antes de comer o entrenar para sostener volumen plasmático y saciedad."
-        },
-        deficit: {
-          window: "Ventana 14:10 · Control de apetito y sensibilidad glucémica",
-          hydration: "400–500 ml de agua 20 min antes de la comida principal para amortiguar hambre y mejorar adherencia."
-        },
-        superavit: {
-          window: "Ventana abierta · Densidad energética sin pesadez gástrica",
-          hydration: "250–350 ml de agua 20 min antes; evita exceso de líquido justo durante el plato si buscas mayor volumen."
-        }
+        recomposicion: { window: "Ventana 12:12 · Anclada a tu sesión (3–4 tomas)", hydration: "350–500 ml de agua + pizca de sodio 20 min antes de comer o entrenar." },
+        deficit: { window: "Ventana 14:10 · Control de apetito y sensibilidad glucémica", hydration: "400–500 ml de agua 20 min antes de la comida principal." },
+        superavit: { window: "Ventana abierta · Densidad energética sin pesadez gástrica", hydration: "250–350 ml de agua 20 min antes de la sesión." }
       };
 
       const MINDSET_CARDS = [
-        {
-          pillar: "Identidad & Adherencia",
-          quote: "La báscula mide el momento; tu constancia construye la forma.",
-          body: "El glucógeno y el agua fluctúan a diario. Cuando sostienes la calidad de tus series y tu proteína, la composición cambia aunque el número tarde en ceder.",
-          photo: "https://images.unsplash.com/photo-1549060279-7e168fcee0c2?auto=format&fit=crop&w=1200&q=75"
-        },
-        {
-          pillar: "Autonomía & Precisión",
-          quote: "Dejar repeticiones en reserva no es frenar: es comprar la siguiente sesión.",
-          body: "Entrenar al límite absoluto cada día fatiga el sistema nervioso y reduce el volumen útil de la semana. La precisión vence al ego.",
-          photo: "https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&w=1200&q=75"
-        },
-        {
-          pillar: "Competencia & Ritmo",
-          quote: "No necesitas perfección hoy; necesitas volver a ejecutar mañana.",
-          body: "La recomposición corporal es un acumulado de semanas limpias. Una comida fuera de guion no reinicia tu progreso; abandonarlo sí.",
-          photo: "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&w=1200&q=75"
-        }
+        { pillar: "Identidad & Adherencia", quote: "La báscula mide el momento; tu constancia construye la forma.", body: "El glucógeno y el agua fluctúan a diario. Cuando sostienes la calidad de tus series y tu proteína, la composición cambia.", photo: "https://images.unsplash.com/photo-1549060279-7e168fcee0c2?auto=format&fit=crop&w=1200&q=75" },
+        { pillar: "Autonomía & Precisión", quote: "Dejar repeticiones en reserva no es frenar: es comprar la siguiente sesión.", body: "La precisión vence al ego y protege el volumen útil de la semana.", photo: "https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&w=1200&q=75" },
+        { pillar: "Competencia & Ritmo", quote: "No necesitas perfección hoy; necesitas volver a ejecutar mañana.", body: "La recomposición corporal es un acumulado de semanas limpias.", photo: "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&w=1200&q=75" }
       ];
 
       const MEAL_PHOTOS = [
@@ -793,8 +760,9 @@
         nutritionGoal: "recomposicion",
         uploadedMealPhoto: "",
         deviceId: "DEV-" + Math.random().toString(36).slice(2, 6).toUpperCase() + "-" + Math.random().toString(36).slice(2, 6).toUpperCase(),
-        execUrl: "",
-        ghRepo: "",
+        execUrl: DEFAULT_EXEC,
+        ghRepo: "ALTUS-LAB110/ALTUS-RC",
+        sheetEmails: ["gderranta@gmail.com"],
         repoFiles: {
           "modules/programa.js": "export const PROGRAMA = { tab: 'Base_AppSheet', autoRegulate: true };",
           "modules/control.js": "export const CONTROL = { charts: ['dual', 'radar', 'density', 'weight'] };",
@@ -813,7 +781,7 @@
             tallaCm: 170,
             entorno: "Gimnasio Comercial",
             fechaInicio: "2026-08-17",
-            selectedDate: "2026-12-01",
+            selectedDate: "2026-12-23",
             readiness: { sueno: 4, fatiga: 2, doms: 2, estres: 1 },
             historyLoad: [
               { label: "S17", tonelaje: 4120, hipertrofico: 3850, densidad: 69, min: 60 },
@@ -832,7 +800,9 @@
               { text: "Proteína distribuida en 3-4 comidas", done: true },
               { text: "Sueño reparador ≥ 7.5 h", done: false }
             ],
-            slots: defaultSlots()
+            sheetRows: [],
+            slots: defaultSlots(),
+            noDataForDate: false
           }
         }
       };
@@ -857,6 +827,9 @@
           if (!raw) return structuredClone(DEFAULT_STATE);
           const parsed = JSON.parse(raw);
           return Object.assign(structuredClone(DEFAULT_STATE), parsed, {
+            execUrl: parsed.execUrl || DEFAULT_EXEC,
+            ghRepo: parsed.ghRepo || "ALTUS-LAB110/ALTUS-RC",
+            sheetEmails: Array.isArray(parsed.sheetEmails) && parsed.sheetEmails.length ? parsed.sheetEmails : ["gderranta@gmail.com"],
             repoFiles: Object.assign(structuredClone(DEFAULT_STATE.repoFiles), parsed.repoFiles || {})
           });
         } catch {
@@ -880,10 +853,26 @@
         setTimeout(() => el.remove(), 2600);
       }
 
+      function normDate(val) {
+        if (!val) return "";
+        const s = String(val).trim();
+        if (/^\d{4}-\d{2}-\d{2}/.test(s)) return s.slice(0, 10);
+        const m = s.match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})$/);
+        if (m) return `${m[3]}-${m[2].padStart(2, "0")}-${m[1].padStart(2, "0")}`;
+        return "";
+      }
+
+      function extractYtId(urlOrId) {
+        const s = String(urlOrId || "").trim();
+        if (/^[A-Za-z0-9_-]{11}$/.test(s)) return s;
+        const m = s.match(/(?:v=|youtu\.be\/|embed\/)([A-Za-z0-9_-]{11})/);
+        return m ? m[1] : "IikP_teeLkI";
+      }
+
       function resolveActiveWeekNum(user, isoDate) {
         const p = String(isoDate || "").split("-").map(Number);
         const s = String(user.fechaInicio || "2026-08-17").split("-").map(Number);
-        if (p.length !== 3 || s.length !== 3) return 20;
+        if (p.length !== 3 || s.length !== 3 || p.some(Number.isNaN) || s.some(Number.isNaN)) return 20;
         const dCur = Date.UTC(p[0], p[1] - 1, p[2]);
         const dStart = Date.UTC(s[0], s[1] - 1, s[2]);
         return Math.max(1, Math.min(30, Math.floor(Math.floor((dCur - dStart) / 86400000) / 7) + 1));
@@ -894,6 +883,109 @@
         if (score >= 75) return { score, tier: "opt", label: "Óptimo", badge: "badge", setsDelta: 0, rirShift: 0, loadFactor: 1 };
         if (score >= 55) return { score, tier: "mod", label: "Moderado", badge: "badge-amber", setsDelta: -1, rirShift: 1, loadFactor: 1 };
         return { score, tier: "low", label: "Descarga", badge: "badge-rose", setsDelta: -1, rirShift: 2, loadFactor: 0.9 };
+      }
+
+      function ensureUserByEmail(email, name = "") {
+        const em = String(email || "").trim().toLowerCase();
+        if (!em) return null;
+        const existingKey = Object.keys(state.users).find((k) => state.users[k].email.toLowerCase() === em);
+        if (existingKey) {
+          if (name) state.users[existingKey].nombre = name;
+          return existingKey;
+        }
+        const safeKey = em.replace(/[^a-z0-9]/g, "_") || "atleta";
+        const key = state.users[safeKey] ? `${safeKey}_${Date.now().toString(36)}` : safeKey;
+        state.users[key] = Object.assign(structuredClone(DEFAULT_STATE.users.gerardo), {
+          email: em,
+          nombre: name || em,
+          code: "IM-5RP3N6",
+          boundDevice: "",
+          sheetRows: [],
+          slots: defaultSlots()
+        });
+        return key;
+      }
+
+      function mapSheetRowsToSlots(rows, user, dateISO) {
+        const targetDate = normDate(dateISO);
+        const weekNum = resolveActiveWeekNum(user, targetDate);
+
+        let matched = rows.filter((r) => normDate(r.fecha__asignada || r.fecha_asignada || r.fecha) === targetDate);
+        if (!matched.length) {
+          matched = rows.filter((r) => String(r.semana_numero || r.semana || "").replace(/\D+/g, "") === String(weekNum));
+        }
+
+        if (!matched.length) {
+          user.noDataForDate = true;
+          return;
+        }
+
+        user.noDataForDate = false;
+        user.slots = matched.map((r, i) => {
+          const pauseRaw = String(r.pausa || "90").replace(/\D+/g, "");
+          const setsRaw = Number(r.series) || 3;
+          const kgRaw = Number(r.peso_kg) || 0;
+          return {
+            _row: r._row || 0,
+            slot: r.bloque || r.sesion_abc || `Bloque ${i + 1}`,
+            vector: r.musculo_enfoque || "Base_AppSheet",
+            name: r.ejercicio || `Ejercicio ${i + 1}`,
+            sets: setsRaw,
+            reps: r.reps_programadas || "10 reps",
+            rest: Number(pauseRaw) || 90,
+            kg: kgRaw,
+            rirNum: 2,
+            ytId: extractYtId(r.link_video || r.miniatura),
+            note: r.biomecanica || r.metodo_carga || "Programación sincronizada desde Base_AppSheet."
+          };
+        });
+      }
+
+      async function syncFromExec(emailOverride = "", force = true) {
+        const execUrl = (document.getElementById("m-exec-url")?.value || state.execUrl || DEFAULT_EXEC).trim();
+        state.execUrl = execUrl;
+        const user = getUser();
+        const targetEmail = String(emailOverride || user.email || "").trim().toLowerCase();
+        const statusEl = document.getElementById("m-sync-status");
+
+        const sep = execUrl.includes("?") ? "&" : "?";
+        const emailsUrl = `${execUrl}${sep}action=EMAILS&_t=${Date.now()}`;
+        const readUrl = `${execUrl}${sep}action=READ&correo=${encodeURIComponent(targetEmail)}&_t=${Date.now()}`;
+
+        const [emailsRes, readRes] = await Promise.all([
+          fetch(emailsUrl, { cache: "no-store", redirect: "follow" }),
+          fetch(readUrl, { cache: "no-store", redirect: "follow" })
+        ]);
+        const emailsData = await emailsRes.json();
+        const readData = await readRes.json();
+
+        const emails = Array.isArray(readData?.emails) && readData.emails.length
+          ? readData.emails
+          : (Array.isArray(emailsData?.emails) ? emailsData.emails : []);
+
+        if (emails.length) {
+          state.sheetEmails = [...new Set(emails.map((e) => String(e).trim().toLowerCase()).filter(Boolean))];
+          state.sheetEmails.forEach((em) => ensureUserByEmail(em));
+        }
+
+        const rows = Array.isArray(readData?.rows) ? readData.rows : [];
+        if (targetEmail) {
+          const k = ensureUserByEmail(targetEmail, rows[0]?.nombre_paciente || "");
+          if (k) state.activeUserKey = k;
+        }
+        const activeUser = getUser();
+        activeUser.sheetRows = rows;
+        if (rows.length) {
+          mapSheetRowsToSlots(rows, activeUser, activeUser.selectedDate);
+        } else if (force) {
+          activeUser.noDataForDate = true;
+        }
+
+        saveState();
+        if (statusEl) {
+          statusEl.textContent = `Sincronizado: ${state.sheetEmails.length} correos · ${rows.length} filas de ${activeUser.email}`;
+        }
+        return { emails: state.sheetEmails, rows };
       }
 
       function startTimer(sec) {
@@ -1105,9 +1197,6 @@
           ctx.fillStyle = "#38bdf8";
           ctx.font = "700 32px monospace";
           wrapCanvasText(ctx, strat.window, 92, 435, 896, 46);
-          ctx.fillStyle = "#cbd5e1";
-          ctx.font = "400 30px Inter, system-ui, sans-serif";
-          wrapCanvasText(ctx, "Avena con proteína y frutos rojos · Pollo, arroz y ensalada · Pescado blanco con vegetales.", 92, 560, 896, 46);
         } else {
           ctx.fillStyle = "#f8fafc";
           ctx.font = "800 54px Inter, system-ui, sans-serif";
@@ -1115,15 +1204,9 @@
           ctx.fillStyle = "#10b981";
           ctx.font = "800 84px monospace";
           ctx.fillText(`${hLast.tonelaje} kg`, 92, 520);
-          ctx.fillStyle = "#94a3b8";
-          ctx.font = "600 28px Inter, system-ui, sans-serif";
-          ctx.fillText("TONELAJE SEMANAL", 92, 568);
           ctx.fillStyle = "#38bdf8";
           ctx.font = "800 84px monospace";
           ctx.fillText(`${wLast.cintura} cm`, 92, 740);
-          ctx.fillStyle = "#94a3b8";
-          ctx.font = "600 28px Inter, system-ui, sans-serif";
-          ctx.fillText(`CINTURA · PESO ${wLast.peso} KG`, 92, 788);
         }
 
         return canvas.toDataURL("image/png");
@@ -1196,11 +1279,17 @@
           </div>
           <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
             <span class="badge ${read.badge}">${read.score}% · ${read.label}</span>
-            <input id="session-date" type="date" class="input mono" style="width:165px;" value="${u.selectedDate}" />
+            <input id="session-date" type="date" class="input mono" style="width:165px;" value="${u.selectedDate || "2026-12-23"}" />
           </div>
         `;
         document.getElementById("session-date").onchange = (e) => {
-          if (e.target.value) { u.selectedDate = e.target.value; saveState(); renderAll(); }
+          if (!e.target.value) return;
+          u.selectedDate = e.target.value;
+          if (Array.isArray(u.sheetRows) && u.sheetRows.length) {
+            mapSheetRowsToSlots(u.sheetRows, u, u.selectedDate);
+          }
+          saveState();
+          renderAll();
         };
 
         const r = u.readiness;
@@ -1227,8 +1316,12 @@
           sl.oninput = (e) => { u.readiness[e.target.dataset.radar] = Number(e.target.value); saveState(); renderAll(); };
         });
 
-        document.getElementById("session-list").innerHTML = u.slots.map((ex, idx) => {
-          const isMain = ex.slot.startsWith("Principal");
+        const emptyBanner = u.noDataForDate
+          ? `<div class="card" style="border-color:var(--border-amber);color:#fcd34d;font-size:12.5px;">Sin filas exactas en Base_AppSheet para ${u.email} en ${u.selectedDate} (Semana ${weekNum}). Mostrando última sesión cargada.</div>`
+          : "";
+
+        document.getElementById("session-list").innerHTML = emptyBanner + u.slots.map((ex, idx) => {
+          const isMain = String(ex.slot).startsWith("Principal");
           const adjSets = isMain ? Math.max(1, ex.sets + read.setsDelta) : ex.sets;
           const adjRir = isMain ? Math.min(5, ex.rirNum + read.rirShift) : ex.rirNum;
           const adjKg = Number((ex.kg * read.loadFactor).toFixed(1));
@@ -1290,7 +1383,7 @@
             if (last) {
               const ton = kg * reps;
               last.tonelaje += ton;
-              last.hipertrofico += Math.round(ton * (ex.slot.startsWith("Principal") ? 1 : 0.5));
+              last.hipertrofico += Math.round(ton * (String(ex.slot).startsWith("Principal") ? 1 : 0.5));
               last.densidad = Math.round(last.tonelaje / (last.min || 60));
             }
             if (ex.rest > 0) startTimer(ex.rest);
@@ -1350,27 +1443,9 @@
 
         const day = Math.floor((Date.now() - new Date(new Date().getFullYear(), 0, 0)) / 86400000);
         const meals = [
-          {
-            title: "Pre-Entreno",
-            macros: "26g P · 30g C · 2g G",
-            dish: "Tazón de avena cocida con clara/whey, canela y frutos rojos.",
-            strategy: "Carbohidrato de fácil vaciado + leucina para sostener el RIR.",
-            swap: "Intercambio: 2 huevos + 1 tortilla de maíz + fruta."
-          },
-          {
-            title: "Comida Principal",
-            macros: "48g P · 52g C · 12g G",
-            dish: "180g pechuga o corte magro + 180g arroz cocido + ensalada verde.",
-            strategy: "Umbral proteico completo para síntesis muscular y saciedad.",
-            swap: "Intercambio: atún sellado con papa cambray y vegetales."
-          },
-          {
-            title: "Cena",
-            macros: "42g P · 18g C · 9g G",
-            dish: "160g pescado blanco o res magra + calabacitas y espárragos.",
-            strategy: "Fibra y proteína estable para recuperación nocturna.",
-            swap: "Intercambio: pollo desmenuzado en caldo ligero con verduras."
-          }
+          { title: "Pre-Entreno", macros: "26g P · 30g C · 2g G", dish: "Tazón de avena cocida con clara/whey, canela y frutos rojos.", strategy: "Carbohidrato de fácil vaciado + leucina para sostener el RIR.", swap: "Intercambio: 2 huevos + 1 tortilla de maíz + fruta." },
+          { title: "Comida Principal", macros: "48g P · 52g C · 12g G", dish: "180g pechuga o corte magro + 180g arroz cocido + ensalada verde.", strategy: "Umbral proteico completo para síntesis muscular y saciedad.", swap: "Intercambio: atún sellado con papa cambray y vegetales." },
+          { title: "Cena", macros: "42g P · 18g C · 9g G", dish: "160g pescado blanco o res magra + calabacitas y espárragos.", strategy: "Fibra y proteína estable para recuperación nocturna.", swap: "Intercambio: pollo desmenuzado en caldo ligero con verduras." }
         ];
 
         document.getElementById("meals-grid").innerHTML = meals.map((m, i) => {
@@ -1391,12 +1466,7 @@
         }).join("");
       }
 
-      document.getElementById("nutrition-goal-select").onchange = (e) => {
-        state.nutritionGoal = e.target.value;
-        saveState();
-        renderMeals();
-      };
-
+      document.getElementById("nutrition-goal-select").onchange = (e) => { state.nutritionGoal = e.target.value; saveState(); renderMeals(); };
       document.getElementById("btn-start-hydration").onclick = () => {
         clearInterval(hydrationInterval);
         hydrationRemaining = 1200;
@@ -1406,42 +1476,27 @@
           const m = String(Math.floor(hydrationRemaining / 60)).padStart(2, "0");
           const s = String(hydrationRemaining % 60).padStart(2, "0");
           disp.textContent = `${m}:${s}`;
-          if (hydrationRemaining <= 0) {
-            clearInterval(hydrationInterval);
-            toast("Ventana de hidratación completada.");
-            return;
-          }
+          if (hydrationRemaining <= 0) { clearInterval(hydrationInterval); toast("Ventana completada."); return; }
           hydrationRemaining -= 1;
         };
         tick();
         hydrationInterval = setInterval(tick, 1000);
       };
-
       document.getElementById("btn-copy-grocery").onclick = async () => {
-        const text = "Lista ALTUS LAB:\n• Avena, frutos rojos y proteína\n• Pechuga/corte magro y arroz\n• Pescado blanco, vegetales y electrolitos";
-        try { await navigator.clipboard?.writeText(text); } catch {}
+        try { await navigator.clipboard?.writeText("Lista ALTUS LAB:\n• Avena y proteína\n• Pechuga/arroz\n• Pescado y vegetales"); } catch {}
         toast("Lista de compras copiada.");
       };
-
       document.getElementById("btn-install-app").onclick = async () => {
-        if (deferredPrompt) {
-          deferredPrompt.prompt();
-          await deferredPrompt.userChoice;
-          deferredPrompt = null;
-        } else {
-          toast("Usa 'Agregar a pantalla principal' en tu navegador.");
-        }
+        if (deferredPrompt) { deferredPrompt.prompt(); await deferredPrompt.userChoice; deferredPrompt = null; }
+        else toast("Usa 'Agregar a pantalla principal' en tu navegador.");
       };
 
-      document.getElementById("btn-login").onclick = () => {
+      document.getElementById("btn-login").onclick = async () => {
         const email = document.getElementById("login-email").value.trim().toLowerCase();
         const code = document.getElementById("login-code").value.trim().toUpperCase();
         const isMaster = code === MASTER_CODE;
         let key = Object.keys(state.users).find((k) => state.users[k].email.toLowerCase() === email);
-        if (!key && isMaster && email) {
-          key = email.split("@")[0] || "atleta";
-          state.users[key] = Object.assign(structuredClone(DEFAULT_STATE.users.gerardo), { email, nombre: email, code: "ACTIVO", boundDevice: "" });
-        }
+        if (!key && isMaster && email) key = ensureUserByEmail(email);
         if (!key) return toast("Correo no registrado.");
         const u = state.users[key];
         if (!isMaster && u.status === "suspendido") return toast("Acceso suspendido.");
@@ -1452,7 +1507,7 @@
         state.loggedIn = true;
         saveState();
         renderAll();
-        toast(isMaster ? "Acceso maestro habilitado." : "Dispositivo vinculado.");
+        try { await syncFromExec(email, false); renderAll(); } catch {}
       };
 
       document.querySelectorAll(".nav-btn").forEach((btn) => {
@@ -1466,87 +1521,62 @@
         if (!p && !c) return toast("Ingresa peso o cintura.");
         const last = u.weeklyWeights[u.weeklyWeights.length - 1];
         u.weeklyWeights.push({ label: `S${u.weeklyWeights.length + 17}`, peso: p || last.peso, cintura: c || last.cintura });
-        saveState();
-        renderAll();
-        toast("Registro guardado.");
+        saveState(); renderAll(); toast("Registro guardado.");
       };
-
       document.getElementById("btn-share-progress").onclick = () => {
         const u = getUser();
         const w = u.weeklyWeights[u.weeklyWeights.length - 1];
         shareCard("progreso", `ALTUS LAB · Semana ${resolveActiveWeekNum(u, u.selectedDate)} · Peso ${w.peso} kg · Cintura ${w.cintura} cm`);
       };
-
-      document.getElementById("btn-next-mindset").onclick = () => {
-        state.mindsetIndex += 1;
-        saveState();
-        renderMindset();
-      };
-
-      document.getElementById("btn-share-mindset").onclick = () => {
-        const quote = document.getElementById("mindset-quote").textContent;
-        shareCard("mindset", `${quote} — ALTUS LAB`);
-      };
-
+      document.getElementById("btn-next-mindset").onclick = () => { state.mindsetIndex += 1; saveState(); renderMindset(); };
+      document.getElementById("btn-share-mindset").onclick = () => shareCard("mindset", `${document.getElementById("mindset-quote").textContent} — ALTUS LAB`);
       document.getElementById("meal-photo-upload").onchange = (e) => {
         const file = e.target.files && e.target.files[0];
         if (!file) return;
         const reader = new FileReader();
-        reader.onload = () => {
-          state.uploadedMealPhoto = String(reader.result || "");
-          saveState();
-          renderMeals();
-          toast("Foto de plato cargada.");
-        };
+        reader.onload = () => { state.uploadedMealPhoto = String(reader.result || ""); saveState(); renderMeals(); toast("Foto de plato cargada."); };
         reader.readAsDataURL(file);
       };
+      document.getElementById("btn-share-meal").onclick = () => shareCard("meal", "ALTUS LAB · Estrategia nutricional diaria.");
+      document.getElementById("timer-stop").onclick = () => { clearInterval(timerInterval); document.getElementById("rest-timer").classList.add("hidden"); };
 
-      document.getElementById("btn-share-meal").onclick = () => {
-        shareCard("meal", "ALTUS LAB · Estrategia nutricional diaria y adherencia metabólica.");
-      };
-
-      document.getElementById("timer-stop").onclick = () => {
-        clearInterval(timerInterval);
-        document.getElementById("rest-timer").classList.add("hidden");
-      };
-
-      // 5 toques rápidos -> PIN -> Panel Maestro
       let taps = 0, tapTimer = null;
       document.getElementById("brand-tap-zone").onclick = () => {
-        taps += 1;
-        clearTimeout(tapTimer);
+        taps += 1; clearTimeout(tapTimer);
         tapTimer = setTimeout(() => { taps = 0; }, 2000);
-        if (taps >= 5) {
-          taps = 0;
-          document.getElementById("pin-input").value = "";
-          document.getElementById("pin-modal").classList.remove("hidden");
-        }
+        if (taps >= 5) { taps = 0; document.getElementById("pin-input").value = ""; document.getElementById("pin-modal").classList.remove("hidden"); }
       };
       document.getElementById("pin-close").onclick = () => document.getElementById("pin-modal").classList.add("hidden");
-      document.getElementById("pin-submit").onclick = () => {
+      document.getElementById("pin-submit").onclick = async () => {
         const pin = document.getElementById("pin-input").value.trim().toUpperCase();
         if (!MASTER_PINS.includes(pin)) return toast("PIN inválido.");
         document.getElementById("pin-modal").classList.add("hidden");
         syncMasterModal();
         document.getElementById("master-modal").classList.remove("hidden");
+        try { await syncFromExec(getUser().email, false); syncMasterModal(); renderAll(); } catch {}
       };
       document.getElementById("master-close").onclick = () => document.getElementById("master-modal").classList.add("hidden");
 
       function syncMasterModal() {
         const u = getUser();
+        const allEmails = [...new Set([...(state.sheetEmails || []), ...Object.values(state.users).map((x) => x.email.toLowerCase())])];
         const sel = document.getElementById("m-user-select");
-        sel.innerHTML = Object.entries(state.users).map(([k, usr]) => `<option value="${k}" ${k === state.activeUserKey ? "selected" : ""}>${usr.nombre} (${usr.email})</option>`).join("");
+        sel.innerHTML = allEmails.map((em) => {
+          const key = ensureUserByEmail(em);
+          const usr = state.users[key];
+          const selected = usr.email.toLowerCase() === u.email.toLowerCase() ? "selected" : "";
+          return `<option value="${key}" ${selected}>${usr.nombre} (${usr.email})</option>`;
+        }).join("");
         document.getElementById("m-email-input").value = u.email;
         document.getElementById("m-code-input").value = u.code;
         document.getElementById("m-status-select").value = u.status || "activo";
         document.getElementById("m-device-text").textContent = u.boundDevice || "Libre";
-        document.getElementById("m-exec-url").value = state.execUrl || "";
-        document.getElementById("gh-repo").value = state.ghRepo || "";
+        document.getElementById("m-exec-url").value = state.execUrl || DEFAULT_EXEC;
+        document.getElementById("gh-repo").value = state.ghRepo || "ALTUS-LAB110/ALTUS-RC";
 
         const wSel = document.getElementById("m-week-select");
         const curWeek = resolveActiveWeekNum(u, u.selectedDate);
-        wSel.innerHTML = Array.from({ length: 30 }, (_, i) => i + 1)
-          .map((w) => `<option value="${w}" ${w === curWeek ? "selected" : ""}>Semana ${w}</option>`).join("");
+        wSel.innerHTML = Array.from({ length: 30 }, (_, i) => i + 1).map((w) => `<option value="${w}" ${w === curWeek ? "selected" : ""}>Semana ${w}</option>`).join("");
 
         const vSel = document.getElementById("m-vector-select");
         vSel.innerHTML = Object.keys(VECTORS).map((v) => `<option value="${v}">${v}</option>`).join("");
@@ -1573,18 +1603,25 @@
         bSel.onchange = () => { document.getElementById("gh-block-editor").value = state.repoFiles[bSel.value] || ""; };
       }
 
-      document.getElementById("m-user-select").onchange = (e) => { state.activeUserKey = e.target.value; saveState(); syncMasterModal(); renderAll(); };
-      document.getElementById("m-load-email").onclick = () => {
+      document.getElementById("m-user-select").onchange = async (e) => {
+        state.activeUserKey = e.target.value;
+        saveState();
+        syncMasterModal();
+        renderAll();
+        try { await syncFromExec(getUser().email, false); syncMasterModal(); renderAll(); } catch {}
+      };
+
+      document.getElementById("m-load-email").onclick = async () => {
         const em = document.getElementById("m-email-input").value.trim().toLowerCase();
         if (!em) return toast("Ingresa un correo.");
-        let k = Object.keys(state.users).find((key) => state.users[key].email.toLowerCase() === em);
-        if (!k) {
-          k = em.split("@")[0] || "atleta";
-          state.users[k] = Object.assign(structuredClone(DEFAULT_STATE.users.gerardo), { email: em, nombre: em, boundDevice: "" });
-        }
+        const k = ensureUserByEmail(em);
         state.activeUserKey = k;
-        saveState(); syncMasterModal(); renderAll();
+        saveState();
+        syncMasterModal();
+        renderAll();
+        try { await syncFromExec(em, false); syncMasterModal(); renderAll(); toast(`Cargado ${em}`); } catch { toast("Error al consultar /exec."); }
       };
+
       document.getElementById("m-save-access").onclick = () => {
         const u = getUser();
         u.email = document.getElementById("m-email-input").value.trim().toLowerCase() || u.email;
@@ -1594,7 +1631,7 @@
       };
       document.getElementById("m-release-device").onclick = () => { getUser().boundDevice = ""; saveState(); syncMasterModal(); toast("Dispositivo liberado."); };
 
-      document.getElementById("m-apply-slot").onclick = () => {
+      document.getElementById("m-apply-slot").onclick = async () => {
         const u = getUser();
         const week = Number(document.getElementById("m-week-select").value) || 1;
         const slot = document.getElementById("m-slot-select").value;
@@ -1606,48 +1643,57 @@
         const entry = { slot, vector: vec, rirNum, ...base };
 
         const slotMatches = u.slots.filter((s) => s.slot === slot);
-        const replacedName = replaceVal === "__NEW__" ? "" : (slotMatches[Number(replaceVal)]?.name || "");
+        const replaced = replaceVal === "__NEW__" ? null : slotMatches[Number(replaceVal)];
         const pos = u.slots.findIndex((s) => s.slot === slot);
-        if (pos >= 0 && replaceVal !== "__NEW__") u.slots[pos] = entry;
-        else u.slots.push(entry);
+        if (pos >= 0 && replaceVal !== "__NEW__") {
+          entry._row = u.slots[pos]._row || 0;
+          u.slots[pos] = entry;
+        } else {
+          u.slots.push(entry);
+        }
 
         const payload = {
           action: "UPSERT_SLOT",
-          sheetId: "1OcCX16RmkmW9Ruse8ZOCZ3OoiNpXHMk9hFf6m_OOhXg",
-          tab: "Base_AppSheet",
-          email: u.email,
+          _row: replaced?._row || entry._row || 0,
+          correo: u.email,
           semana: week,
-          slot,
-          reemplazar_ejercicio: replacedName,
-          vector: vec,
+          fecha: u.selectedDate,
+          bloque: slot,
+          musculo_enfoque: vec,
           ejercicio: entry.name,
-          rir: rirNum,
-          video_id: entry.ytId
+          series: entry.sets,
+          reps_programadas: entry.reps,
+          pausa: entry.rest,
+          link_video: `https://www.youtube.com/watch?v=${entry.ytId}`,
+          biomecanica: entry.note
         };
         document.getElementById("m-sheets-payload").textContent = JSON.stringify(payload, null, 2);
         saveState();
         renderAll();
-        toast(`${slot} actualizado (Semana ${week}).`);
+
+        if (state.execUrl) {
+          try {
+            await fetch(state.execUrl, {
+              method: "POST",
+              headers: { "Content-Type": "text/plain;charset=utf-8" },
+              body: JSON.stringify(payload)
+            });
+            toast(`${slot} actualizado en sesión y Base_AppSheet.`);
+          } catch {
+            toast(`${slot} actualizado en sesión (revisa POST /exec).`);
+          }
+        }
       };
 
       document.getElementById("m-sync-sheets").onclick = async () => {
-        const url = document.getElementById("m-exec-url").value.trim();
-        state.execUrl = url; saveState();
-        if (!url) return toast("URL guardada.");
         try {
-          const res = await fetch(url, {
-            method: "POST",
-            headers: { "Content-Type": "text/plain;charset=utf-8" },
-            body: JSON.stringify({ action: "LOGIN_SYNC", email: getUser().email })
-          });
-          const data = await res.json();
-          if (data && Array.isArray(data.program) && data.program.length) {
-            getUser().slots = data.program;
-            saveState(); renderAll(); toast("Base_AppSheet sincronizada.");
-          } else {
-            toast("Conectado a /exec.");
-          }
-        } catch {
+          const out = await syncFromExec(document.getElementById("m-email-input").value.trim().toLowerCase() || getUser().email, true);
+          syncMasterModal();
+          renderAll();
+          toast(`Sincronizado: ${out.emails.length} correos · ${out.rows.length} filas.`);
+        } catch (err) {
+          const st = document.getElementById("m-sync-status");
+          if (st) st.textContent = `Error: ${err.message || "Revisa despliegue o CORS de /exec."}`;
           toast("Revisa despliegue o CORS de /exec.");
         }
       };
